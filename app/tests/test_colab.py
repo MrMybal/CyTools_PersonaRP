@@ -143,11 +143,11 @@ def test_the_project_carries_no_model_and_no_window(project):
     assert (app / 'workers' / 'tts_worker.py').is_file()
     assert not (app / 'gui').exists() and not (app / 'desktop.py').exists()
     assert not (app / 'tests').exists()
-    assert not list(project.rglob('*.whl'))                   # the SDK comes from GitHub
+    assert not list(project.rglob('*.whl'))                   # the SDK is built from source
     assert (project / 'taches' / 'exemple-valdrenn' / 'personnages' / 'valdrenn.zip').is_file()
     version = json.loads((project / 'outil' / 'VERSION.json').read_text(encoding='utf-8'))
     assert version['tool'] == 'cy.tool.personarp' and 'none' in version['models']
-    assert version['sdk'] == 'CyToolsCore v0.12.0 / CyMCPSDK v0.7.1: Linux native source build'
+    assert version['sdk'] == 'CyToolsCore v0.14.1 / CyMCPSDK v0.7.1: Linux native source build'
 
 
 def test_the_notebook_runs_the_runner_step_by_step(project):

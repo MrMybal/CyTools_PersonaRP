@@ -6,5 +6,7 @@
   "sha256": "d082a026545591dcd5b8991d775e74a3e285679b8f3f52e671299497db8ec5a6",
   "source": "https://github.com/MrMybal/CyToolsCore",
   "platform": "win_amd64",
-  "modelHubClientRevision": "3c69e5fd0b87d1e4640a6147d0120ff8c0d6a32e"
+  "modelHubClientRevision": "3c69e5fd0b87d1e4640a6147d0120ff8c0d6a32e",
+  "sourceDistribution": "cytools_core-0.14.1.tar.gz",
+  "sourceSha256": "fff0e3b1ad919debc931c7e8285a9b3ca6ec98ef334830789171c05e54a30dac"
 }

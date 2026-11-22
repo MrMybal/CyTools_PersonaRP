@@ -158,8 +158,14 @@ def build(target=DEFAULT_TARGET):
     if tool.exists():
         shutil.rmtree(tool)
     shutil.copytree(APP, tool / 'app', ignore=_ignore)
-    # No wheel: CyToolsCore is public, and the runner installs the commit requirements.txt pins.
-    sdk = 'CyToolsCore v0.12.0 / CyMCPSDK v0.7.1: Linux native source build'
+    # Bundle the exact MIT source distribution for the Linux native build.
+    packages = tool/'packages'
+    packages.mkdir()
+    lock = APP/'packages/native-core.json'
+    pinned = json.loads(lock.read_text('utf-8'))
+    shutil.copy2(lock, packages/lock.name)
+    shutil.copy2(APP/'packages'/pinned['sourceDistribution'], packages/pinned['sourceDistribution'])
+    sdk = 'CyToolsCore v0.14.1 / CyMCPSDK v0.7.1: Linux native source build'
 
     shutil.copy2(APP / 'colab' / 'personarp_colab.py', target / 'personarp_colab.py')
     shutil.copy2(APP / 'colab' / 'LISEZ-MOI.md', target / 'LISEZ-MOI.md')
