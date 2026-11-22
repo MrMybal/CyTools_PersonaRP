@@ -30,10 +30,31 @@ def entry(model):
     return info
 
 
-def directory(model):
+def private_directory(model):
     if model not in catalog():
         raise CyToolError('NotFound', 'Unknown conversation model: ' + str(model))
     return LLM_MODELS / model
+
+
+def directory(identifier):
+    from shared_models import assets
+    from cytools_core.model_assets import present
+    info = entry(identifier)
+    local = private_directory(identifier)
+    contract = hub_package(identifier, info)
+    if present(local, contract['files']):
+        return local
+    return assets.shared_root(contract) or local
+
+
+def hub_package(identifier, info):
+    from cytools_core.model_assets import package
+    entries = info['files']
+    if info.get('generatedFile'):
+        # A locally merged model has its own layout and provenance.
+        return package(info['name'], [])
+    return package(info['name'], entries, repository=info.get('repo', ''),
+                   revision=info.get('revision', ''), entry=info['files'][0]['name'])
 
 
 def model_path(model):
@@ -74,6 +95,9 @@ def installed(model, verify=False, context=None):
     info = catalog().get(model)
     if not info:
         return False
+    root = directory(model)
+    if root != private_directory(model):
+        return True  # exact contract verified by CyModelHub
     for item in info['files']:
         path = directory(model) / item['name']
         receipt = read_json(path.with_name(path.name + '.installed.json'))
@@ -115,6 +139,8 @@ def catalog_status(verify=False, context=None):
 def install(context, parameters):
     model = parameters['model']
     info = entry(model)
+    if directory(model) != private_directory(model):
+        return {'model': model, 'installed': True, 'sizeBytes': sum(f['size'] for f in info['files'])}
     if not parameters.get('accept_license'):
         raise CyToolError('LicenseAcceptanceRequired',
                           'Accept the model licence personally before downloading.',
@@ -125,7 +151,7 @@ def install(context, parameters):
     total = sum(f['size'] for f in info['files'])
     done = 0
     for item in info['files']:
-        DownloadManager(directory(model)).download(
+        DownloadManager(private_directory(model)).download(
             item['name'],
             'https://huggingface.co/%s/resolve/%s/%s' % (info['repo'], info['revision'], item['name']),
             sha256=item['sha256'], size=item['size'], revision=info['revision'],
@@ -140,6 +166,8 @@ def install(context, parameters):
         raise CyToolError('IntegrityFailure', 'Model checksum verification failed.')
     write_json(SETTINGS / ('license-llm-' + model + '.json'),
                {'accepted': True, 'license': info.get('license', ''), 'revision': info['revision']})
+    from cytools_core.model_assets import refresh
+    refresh(context)
     return {'model': model, 'installed': True, 'sizeBytes': total}
 
 

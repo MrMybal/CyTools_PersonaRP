@@ -33,7 +33,7 @@ def entry(model):
     return info
 
 
-def directory(model):
+def private_directory(model):
     relative = entry(model)['directory']
     path = (MODELS / relative).resolve()
     if not path.is_relative_to(MODELS.resolve()):
@@ -41,11 +41,31 @@ def directory(model):
     return path
 
 
+def directory(identifier):
+    from shared_models import assets
+    from cytools_core.model_assets import present
+    info = entry(identifier)
+    local = private_directory(identifier)
+    contract = hub_package(identifier, info)
+    if present(local, contract['files']):
+        return local
+    return assets.shared_root(contract) or local
+
+
+def hub_package(identifier, info):
+    from cytools_core.model_assets import package
+    entries = info['files']
+    return package(info['name'], entries, repository=info.get('repo', ''),
+                   revision=info.get('revision', ''), entry='')
+
+
 def installed(model, verify=False, context=None):
     info = catalog().get(model)
     if not info:
         return False
     root = directory(model)
+    if root != private_directory(model):
+        return True  # exact contract verified by CyModelHub
     for item in info['files']:
         path = root / item['name']
         if not path.is_file() or path.stat().st_size != item['size']:
@@ -96,12 +116,14 @@ def catalog_status(verify=False, context=None):
 def install(context, parameters):
     model = parameters['model']
     info = entry(model)
+    if directory(model) != private_directory(model):
+        return {'model': model, 'installed': True, 'sizeBytes': sum(f['size'] for f in info['files'])}
     if not parameters.get('accept_license'):
         raise CyToolError('LicenseAcceptanceRequired',
                           'Accept the model licence personally before downloading.',
                           details={'model': model, 'license': info.get('license', ''),
                                    'source': info.get('page', '')})
-    root = directory(model)
+    root = private_directory(model)
     total = sum(item['size'] for item in info['files'])
     MODELS.mkdir(parents=True, exist_ok=True)
     free = shutil.disk_usage(MODELS).free             # where the weights go
@@ -125,6 +147,8 @@ def install(context, parameters):
         raise CyToolError('IntegrityFailure', 'Voice model verification failed after download.')
     write_json(SETTINGS / ('license-voice-' + model + '.json'),
                {'accepted': True, 'license': info.get('license', ''), 'revision': info['revision']})
+    from cytools_core.model_assets import refresh
+    refresh(context)
     return {'model': model, 'installed': True, 'sizeBytes': total}
 
 
@@ -136,7 +160,7 @@ def installation_resources(model):
 
 def remove(model):
     """Delete the files of one voice model. Only ever called from an explicit request."""
-    root = directory(model)
+    root = private_directory(model)
     if not root.is_dir():
         return {'model': model, 'removed': False}
     shutil.rmtree(root)
