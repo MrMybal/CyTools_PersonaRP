@@ -5,8 +5,14 @@ description: Find a failed installation or operation and preserve useful results
 section: Guide
 order: 70
 parent: overview
-revision: 098183211ad5bb4f
+previous: guide-lisez-moi
+next:
+revision: 902afb47c411e3bb
 ---
+
+## Text replies work but playback is missing {#first-check}
+
+Check the voice engine and the required speech model in **Voice**. Select a voice and generate a short line before attempting a batch.
 
 ## A model or engine is unavailable {#installation}
 

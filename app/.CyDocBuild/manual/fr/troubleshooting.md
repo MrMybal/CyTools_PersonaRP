@@ -5,8 +5,14 @@ description: Identifiez un échec d’installation ou de traitement et conservez
 section: Guide
 order: 70
 parent: overview
-sourceRevision: 098183211ad5bb4f
+previous: guide-lisez-moi
+next:
+sourceRevision: 902afb47c411e3bb
 ---
+
+## Les réponses écrites fonctionnent, mais la voix manque {#first-check}
+
+Dans **Voix**, consultez l’état du moteur et du modèle de synthèse requis. Choisissez une voix et générez une courte réplique avant de traiter un lot.
 
 ## Un modèle ou un moteur est indisponible {#installation}
 

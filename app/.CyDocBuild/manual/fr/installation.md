@@ -5,12 +5,18 @@ description: Préparez le programme, les moteurs et les modèles facultatifs.
 section: Guide
 order: 5
 parent: overview
-sourceRevision: c5a40c7dbc70d66b
+previous: overview#getting-started
+next: guide-lisez-moi#premier-lancement
+sourceRevision: a452d5cff700f494
 ---
 
 ## Démarrer l’application {#start}
 
 Ouvrez `CyTools_PersonaRP.exe` sous Windows. Si l’environnement privé manque, suivez [Fonctions et installation](doc:guide-readme). Les lanceurs et besoins des moteurs varient selon l’application ; un dossier de sources copié n’est pas nécessairement une installation portable.
+
+### Installer et mettre à jour avec CyInstaller {#cyinstaller-releases}
+
+Les installateurs Windows et Linux .run/.deb sont disponibles via [les releases GitHub](https://github.com/MrMybal/CyTools_PersonaRP/releases/latest). Le ZIP portable complet contient son moteur de mise à jour et fonctionne dans un dossier accessible en écriture. Ouvrez **Mises à jour** pour utiliser CyInstaller dans cette copie. Le moteur vérifie les téléchargements GitHub en HTTPS avec SHA-256. Le paquet Debian passe par APT et stocke les données de travail dans le dossier XDG de l’utilisateur. Pour le premier passage à CyInstaller, utilisez un dossier distinct et conservez une sauvegarde externe des données.
 
 ## Moteurs et modèles {#models}
 

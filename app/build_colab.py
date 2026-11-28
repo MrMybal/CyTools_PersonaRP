@@ -165,7 +165,7 @@ def build(target=DEFAULT_TARGET):
     pinned = json.loads(lock.read_text('utf-8'))
     shutil.copy2(lock, packages/lock.name)
     shutil.copy2(APP/'packages'/pinned['sourceDistribution'], packages/pinned['sourceDistribution'])
-    sdk = 'CyToolsCore v0.14.1 / CyMCPSDK v0.7.1: Linux native source build'
+    sdk = 'CyToolsCore v0.14.2 / CyMCPSDK v0.7.1: Linux native source build'
 
     shutil.copy2(APP / 'colab' / 'personarp_colab.py', target / 'personarp_colab.py')
     shutil.copy2(APP / 'colab' / 'LISEZ-MOI.md', target / 'LISEZ-MOI.md')

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "CyTools_PersonaRP",
   "logo": "assets/app-logo.png",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "defaultLocale": "en",
   "locales": [
     {
@@ -126,6 +126,43 @@
         }
       ],
       "anchors": [],
+      "searchSections": [
+        {
+          "anchor": "cytools-personarp-sur-google-colab-taches-de-voix",
+          "start": 50,
+          "end": 618
+        },
+        {
+          "anchor": "mise-en-place-une-fois",
+          "start": 638,
+          "end": 903
+        },
+        {
+          "anchor": "deroule-d-une-session",
+          "start": 923,
+          "end": 2338
+        },
+        {
+          "anchor": "une-tache",
+          "start": 2348,
+          "end": 3434
+        },
+        {
+          "anchor": "les-resultats",
+          "start": 3449,
+          "end": 4109
+        },
+        {
+          "anchor": "plusieurs-repliques-a-la-fois",
+          "start": 4135,
+          "end": 4484
+        },
+        {
+          "anchor": "ce-qui-a-ete-verifie-et-ce-qui-ne-l-a-pas-ete",
+          "start": 4542,
+          "end": 5661
+        }
+      ],
       "languages": [],
       "code": "",
       "assets": [],
@@ -178,6 +215,38 @@
         }
       ],
       "anchors": [],
+      "searchSections": [
+        {
+          "anchor": "nodes-cytools-personarp-pour-comfyui",
+          "start": 38,
+          "end": 280
+        },
+        {
+          "anchor": "installation",
+          "start": 296,
+          "end": 816
+        },
+        {
+          "anchor": "comment-ca-marche",
+          "start": 832,
+          "end": 1471
+        },
+        {
+          "anchor": "la-memoire-graphique",
+          "start": 1490,
+          "end": 1863
+        },
+        {
+          "anchor": "les-nodes",
+          "start": 1872,
+          "end": 3862
+        },
+        {
+          "anchor": "reglages",
+          "start": 3874,
+          "end": 4099
+        }
+      ],
       "languages": [],
       "code": "",
       "assets": [],
@@ -233,6 +302,43 @@
         }
       ],
       "anchors": [],
+      "searchSections": [
+        {
+          "anchor": "mondes-d-exemple",
+          "start": 17,
+          "end": 2194
+        },
+        {
+          "anchor": "valdrenn-fantasy-epique",
+          "start": 2221,
+          "end": 2824
+        },
+        {
+          "anchor": "station-meridienne-science-fiction",
+          "start": 2862,
+          "end": 3246
+        },
+        {
+          "anchor": "neo-marseille-2089-cyberpunk",
+          "start": 3281,
+          "end": 3638
+        },
+        {
+          "anchor": "saint-aubin-des-brumes-1887-horreur-gothique",
+          "start": 3686,
+          "end": 4040
+        },
+        {
+          "anchor": "les-terres-cendrees-post-apocalyptique",
+          "start": 4078,
+          "end": 4415
+        },
+        {
+          "anchor": "l-auberge-du-carrefour-fantasy-douce",
+          "start": 4458,
+          "end": 4826
+        }
+      ],
       "languages": [],
       "code": "",
       "assets": [],
@@ -246,6 +352,8 @@
       "section": "Guide",
       "order": 10,
       "parent": "overview",
+      "previous": "installation#start",
+      "next": "troubleshooting",
       "revision": "4c877141aece0611",
       "locale": "en",
       "html": "<h2 id=\"cytools-personarp-0-1-3\">CyTools PersonaRP<a class=\"heading-anchor\" href=\"#/en/guide-lisez-moi/cytools-personarp-0-1-3\" aria-label=\"Link to CyTools PersonaRP\">#</a></h2><p>Launch CyTools_PersonaRP.exe. The window opens directly: no terminal, no JSON to write.</p>\n<p>No model is provided with the tool. Engines and models are downloaded from the interface, each with its license to accept: see First launch below. PersonaRP keeps its own copies and does not depend on any other tool.</p>\n<h2 id=\"installer-la-version-binaire-windows-x64\">Install the binary version (Windows x64)<a class=\"heading-anchor\" href=\"#/en/guide-lisez-moi/installer-la-version-binaire-windows-x64\" aria-label=\"Link to Install the binary version (Windows x64)\">#</a></h2><p>Each release of the repository (<a href=\"https://github.com/MrMybal/CyTools_PersonaRP/releases\" target=\"_blank\" rel=\"noopener noreferrer\">https://github.com/MrMybal/CyTools_PersonaRP/releases</a>) contains <code>CyTools_PersonaRP-&lt;version&gt;-windows-x64.zip</code>: the launcher, the application and a private Python 3.11 with everything it needs. Extract the zip in a folder where you can write, then double-click on <code>CyTools_PersonaRP.exe</code>: neither Python, nor git, nor compiler are required. Once the speech engine is installed, do not move the folder: this engine is a Python environment linked to its location. <code>SHA256SUMS.txt</code> gives the hashes of the release files; <code>cytools-app.zip</code> is the application only, used by the Updates tab.</p>\n<h2 id=\"premier-lancement\">First launch<a class=\"heading-anchor\" href=\"#/en/guide-lisez-moi/premier-lancement\" aria-label=\"Link to First launch\">#</a></h2><ol>\n<li>Models tab: install the conversation engine (CUDA for a card NVIDIA, otherwise CPU), then at least one conversation model. The example sheets are set to Nymphaea RP 4B; any other installed model is selected on the sheet, Models tab.</li>\n<li>Voice tab: install the speech engine (about 8 GB), then useful voice models — 1.7B Base for stable voices, 1.7B VoiceDesign for inventing a voice, 1.7B CustomVoice for predefined voices, Whisper for transcription.</li>\n<li>Optional, Models tab: a vision model (Qwen2.5-VL 7B) for reading character photos.</li>\n</ol>\n<p>Each download is cancelled and restarted, and is not declared installed until its SHA-256 is verified.</p>\n<h2 id=\"ce-que-fait-l-outil\">What the tool does<a class=\"heading-anchor\" href=\"#/en/guide-lisez-moi/ce-que-fait-l-outil\" aria-label=\"Link to What the tool does\">#</a></h2><p>Create persistent characters, make them live in a shared world, play scenes with them, and retrieve for each line a description of what a camera would see.</p>\n<ul>\n<li>Characters — a complete sheet: identity, appearance, personality, way of speaking, past, current state, memory, relationships, voice, visual direction, and model settings. Each recording creates a revision; the old one is kept and restorable.</li>\n<li>Worlds — the shared lore: locations, factions, laws, timeline, glossary, what must remain true and what never happens. Multiple characters can share a world; each knows who else lives there.</li>\n<li>Relationships — who is who to each other, with a feeling, trust, a shared history, tension, and what is hidden. The reverse link can be written automatically on the other sheet.</li>\n<li>Scenes — a saved conversation by character, replayed exactly as it was later.</li>\n<li>Memory — explicit. Nothing is extracted from a conversation without your addition.</li>\n<li>Assistant — to write a sheet, a world, or a single section. The proposal is reviewed and modifiable; it is applied only if you request it.</li>\n<li>Stable voice — a 12 to 24-second recording captured once, then cloned for all subsequent lines, with gameplay annotations written by the character themselves.</li>\n<li>Import / export — a character is exported with its world and voice sheet — and, if you check Include their scenes, the scenes played with him (the lines, not the takes) —, in a single transportable file.</li>\n</ul>\n<h2 id=\"mondes-d-exemple\">Example worlds<a class=\"heading-anchor\" href=\"#/en/guide-lisez-moi/mondes-d-exemple\" aria-label=\"Link to Example worlds\">#</a></h2><p>Six worlds ready to play are provided, each with three or four complete characters, their relationships and a secret to discover: an epic fantasy in the spirit of great sagas (entirely original), a space station science-fiction, a cyberpunk marseillais, a gothic horror normande, a post-apocalyptic of caravans and a sweet fantasy in the spirit of the Floating Archives.</p>\n<p>Library Tab › Examples, Import World button. Import is a copy: the example never changes and an existing character is never overwritten. Files are in <code>app/examples</code>, with their presentation in <code>app/examples/LISEZ-MOI.md</code>. Each character comes with its stable voice: one can play and hear a scene right after import.</p>\n<h2 id=\"les-descriptions-d-image-de-video-et-de-mouvement\">Image descriptions, video, and movement<a class=\"heading-anchor\" href=\"#/en/guide-lisez-moi/les-descriptions-d-image-de-video-et-de-mouvement\" aria-label=\"Link to Image descriptions, video, and movement\">#</a></h2><p>In the sheet, visual direction tab, activate &#39;Describe the plan at each response&#39;. At each reply, the tool produces in addition to the dialogue a structured JSON object : look, pose, expression, action, sequence of timed movements, framing, setting, lighting, plus a written image prompt and a video prompt.</p>\n<p>This block appears in the conversation, folded under the line, and it is copyable. It is never spoken aloud: it&#39;s data, not dialogue. The tool described, it neither creates nor image nor video — the prompt is meant to be directed toward a rendering tool.</p>\n<p>By default the description is produced by a forced second pass: the game model writes the line, then a separate pass describes the plan with a grammar that guarantees a JSON valid. This is why the description never overflows into the dialogue. A small roleplay model fills the structure but remains poor; one can choose a larger model for the description alone, without changing the one that plays.</p>\n<p>The &#39;additional targets&#39; allow you to request a specific form expected by a particular tool: give its name, and the descriptor fills a separate entry for it.</p>\n<h2 id=\"les-photos-de-personnage\">Character photos<a class=\"heading-anchor\" href=\"#/en/guide-lisez-moi/les-photos-de-personnage\" aria-label=\"Link to Character photos\">#</a></h2><p>In the sheet, under the Appearance tab, you can attach photographs: a portrait, a full-body shot, an outfit, a detail, an expression, a setting. They are copied next to the character, they go with an export, and the tool signals if one of them has been moved or modified since its addition. The game model never sees them: it only reads text.</p>\n<h3 id=\"extraire-la-description-visuelle\">Extract the visual description<a class=\"heading-anchor\" href=\"#/en/guide-lisez-moi/extraire-la-description-visuelle\" aria-label=\"Link to Extract the visual description\">#</a></h3><p>Button Describe the character from this photo. A vision model reads the image in two steps. It first looks at: it describes the person in detailed prose (face, skin, hair, eyes, expression, each piece of clothing with its color, material, and patterns, jewelry, bags, marks), where these models are the most precise. Then it writes the Appearance branch from what it has seen: summary, build, face, hair, eyes, skin, outfit, marks, accessories, apparent age — sentences, not isolated words — and especially the visual tags. A field that the photo does not show (build on a portrait) remains empty rather than invented; what slips from another language or alphabet is removed.</p>\n<p>These tags are the key point. They are six to twelve groups of words, such as &#39;black hair updo&#39;, &#39;blue kimono with embroidered stars&#39;, &#39;brown leather bag&#39;, which are then taken verbatim in each image prompt for the character. This is what makes it recognizable from one shot to another. The decoding grammar forbids too short tags: &#39;woman&#39;, &#39;blue&#39;, or &#39;blue eyes&#39; do not identify anyone.</p>\n<p>The result is a suggestion, not a direct writing: you read it in the Assistant tab and apply it if it suits you. It only replaces the Appearance branch; memory, past, and relationships are not affected. The model is instructed to describe only what is visible and never to invent a name or story from an image.</p>\n<p>The vision model (Qwen2.5-VL 7B, 6 GB) installs from the Models tab, like the others, with license acceptance. It takes about 20 seconds per photo on GPU (both times included).</p>\n<h2 id=\"la-voix\">The voice<a class=\"heading-anchor\" href=\"#/en/guide-lisez-moi/la-voix\" aria-label=\"Link to The voice\">#</a></h2><p>The voice counts as much as the text: it is what makes a dialogue playable. Voice tab.</p>\n<h3 id=\"creer-une-voix-stable\">Create a stable voice<a class=\"heading-anchor\" href=\"#/en/guide-lisez-moi/creer-une-voix-stable\" aria-label=\"Link to Create a stable voice\">#</a></h3><p>This is the heart of the system, in three steps.</p>\n<ol>\n<li>Capture a take of 12 to 24 seconds. Either you describe the voice in one sentence (&quot;woman, late twenties, deep and steady, slow pace, contained warmth&quot;) and it is created; or you choose a predefined voice; or you provide your own recording — a file, or Record from Microphone in Use Your Own Recording (microphone selection, level displayed, automatic stop at 30 seconds; the WAV is stored in <code>data/inputs</code>). The take is automatically transcribed because a clone needs the actual words spoken, not the ones you wanted.</li>\n<li>Listen. The duration is displayed and the tool says if it is in the right window.</li>\n<li>Keep. The take becomes a stable voice: locked, recorded fingerprint, tied to the character. All its subsequent lines are cloned from this take, so the voice does not drift from one line to another or from one session to another.</li>\n</ol>\n<p>The take is kept next to the library, not in the job&#39;s temporary folder: you can pick it up tomorrow. Check if the reference recording has been moved or modified instead of producing a voice that no longer sounds like anything.</p>\n<h3 id=\"le-jeu-vocal\">The vocal audio<a class=\"heading-anchor\" href=\"#/en/guide-lisez-moi/le-jeu-vocal\" aria-label=\"Link to The vocal audio\">#</a></h3><p>The character can write their own directions in their lines: <code>[ton: sourd]</code>, <code>[pause: 400ms]</code>, <code>[émotion: soulagement]</code>, <code>[rythme: lent]</code>, <code>[murmure]</code>, <code>[emphase: jamais]</code> — in French as well as in English. A tone remains active until it is changed or reset to <code>normal</code>; an emphasis is valid only for its passage. Pauses become real silences at the right duration. None of this is pronounced.</p>\n<p>Néanmoins, neither are read: the stage directions between asterisks (adjustable) and the scene description, never.</p>\n<p>By default, the way of speaking is derived from the character sheet — personality, style of speech, register, mood at the moment — and the line to which the character is responding. Memory and lore are not injected into the voice command: these are not game elements.</p>\n<p>A note on a limitation: a cloned voice does not read any written instructions. The Qwen3-TTS cloning model reproduces its take and does not have an input for direction; therefore, the <code>[ton: …]</code>, <code>[émotion: …]</code>, and permanent direction instructions only guide invented voices and predefined voices. However, pauses apply to all voices.</p>\n<p>Speed and height (in the sheet, Voice tab) are set for each character: ×0.5 to ×2 and ±12 semitones. They are applied after the model, by signal processing (speed does not change the height), to each spoken line — scenes, translations, batches — and never to the take from which a stable voice is drawn, to keep the cloning faithful. A few semitones change the height of a voice; an octave makes it another voice.</p>\n<p>Each line keeps all its takes. Redoing a line adds a take instead of replacing the previous one: Take 2 out of 3, the arrows to switch between them (the line plays the one you choose), and Put this take in the trash to exclude it — it goes to <code>audio/&lt;scène&gt;/.trash</code>, nothing is deleted.</p>\n<h3 id=\"traduire-une-scene-et-l-entendre-dans-une-autre-langue\">Translate a scene and hear it in another language<a class=\"heading-anchor\" href=\"#/en/guide-lisez-moi/traduire-une-scene-et-l-entendre-dans-une-autre-langue\" aria-label=\"Link to Translate a scene and hear it in another language\">#</a></h3><p>A scene is written in the language of the character. Then, in the Scene tab, the Translation and voice in other languages:</p>\n<ol>\n<li>choose the language and the translation model — any installed model, not necessarily the one that plays the character;</li>\n<li>Translate the scene. The translation is placed next to each line: the original is never modified, and a scene can carry several languages. Lines already translated are not sent back to the model; Force a re-translation makes a new pass. Acting notes (<code>[ton: …]</code>, <code>[pause: …]</code>) are hidden before translation and restored after: the model cannot translate or invent them. If it loses one, it is displayed under the line. Each request carries the context of the scene, which the model reads without translating: the world (genre, tone, setting, and first the places, factions, and glossary terms that the lines mention), the way the character speaks, where the scene is (location, time, mood), and the preceding lines, in their original words — even when only one line is translated. A precision for the translator is added in the box. An ambiguous word takes on the meaning it has here: isolated, “The col is closed” has become “the gate”; in its scene, “the pass”. World terms keep the same translation everywhere. The first time a scene mentions the world, a place, a faction, or a glossary term, it is translated once and stored in the world, with its language; all subsequent translations in all scenes must use it as is (&quot;King-Cinder&quot; remains &quot;the Ash-King&quot;). A line that forgets it is asked once; what is still missing is signaled under the line. A common word that writes like a term (&quot;naming&quot; the dead, when the glossary has &quot;Name&quot;) remains a common word; a term is recognized even when French contracts its article (&quot;</li>\n</ol>\n<p>World terms keep the same translation everywhere. The first time a scene mentions the world, a place, a faction, or a glossary term, it is translated once and stored in the world, with its language; all subsequent translations in all scenes must use it as is (&quot;Roi-Cendre&quot; remains &quot;the Ash-King&quot;). A line that forgets it is asked once; what is still missing is signaled under the line. A common word that writes like a term (&quot;naming&quot; the dead, when the glossary has &quot;Name&quot;) remains a common word; a term is recognized even when French contracts its article (&quot; In the &#39;Archives Flottantes&#39; or &#39;Pont des Brumes&#39;. The lexicon is read and corrected in the &#39;Mondes&#39; tab › Translation of terms: what you write there is never replaced, and it travels with the world in the exports.\n3. Say in English (or the chosen language) on each line of dialogue. The take is kept with the scene (<code>data/sessions/&lt;personnage&gt;/audio/</code>) and can be replayed without being redone.</p>\n<p>Configure the voice for each language on the character sheet, in the &#39;Personnages&#39; tab › Voix › Autres langues. For each language, you choose:</p>\n<ul>\n<li>The same voice, keeping the accent — the character speaks English with their French accent. This is what happens for a language that you haven&#39;t configured.</li>\n<li>The same voice, native pronunciation — only the tone is taken from the take; the words are pronounced as the model pronounces this language.</li>\n<li>A stable other voice — a real English voice for English. Capture it in the &#39;Voix&#39; tab with the language of the take: English, describe a native speaker, then Keep it as: their voice only in English. The character&#39;s main voice is not affected. An imported recording can also serve.</li>\n<li>An invented or predefined voice, with a specific direction for the language.</li>\n</ul>\n<p>Each language can also have its own seed. The &#39;Voix&#39; tab&#39;s test bench has a choice of spoken language: you hear what the sheet will produce without playing the scene, and the line under the choice says which voice will be used.</p>\n<h3 id=\"faire-dire-toute-une-liste-de-repliques-les-taches-de-l-onglet-lots\">To make a character say a whole list of lines: the Lots tab tasks<a class=\"heading-anchor\" href=\"#/en/guide-lisez-moi/faire-dire-toute-une-liste-de-repliques-les-taches-de-l-onglet-lots\" aria-label=\"Link to To make a character say a whole list of lines: the Lots tab tasks\">#</a></h3><p>The Lots tab launches tasks. A task makes a character say a whole list of lines — what each line says — and stores everything in its own folder. The lines are not generated one by one: they are generated in batches in a single copy of the voice model, as many as the free graphics memory can hold. A rented high-end card is therefore fully utilized instead of waiting for each line to be generated.</p>\n<p>A task can bring its own characters. Task Characters section: add one or more packages exported by PersonaRP (Library › Export and import, Include references). A package contains the complete character: the sheet, their world, and all their stable voices, including those in other languages. They are copied into the task folder, never into your library, and are searched before the library. Uncheck Search also in my library so that a task only speaks with what it brings — this is the case for a rented machine that has nothing else. A voice whose recording no longer matches its fingerprint is excluded and reported, never used as if it were the same.</p>\n<p>The list is given in three ways:</p>\n<ul>\n<li>a script, one line per line of dialogue : <code>Maëlis: Le col est fermé.</code>, or <code>COL-01 | Maëlis: Le col est fermé.</code> to give ID to the line. A line without a name continues the previous line, a line that starts with <code>#</code> is a comment, and stage directions (<code>[ton: …]</code>, <code>[pause: 400ms]</code>) are kept ;</li>\n<li>a CSV (<code>;</code> separator, <code>,</code> separator or tab) with a header line: <code>personnage</code>, <code>texte</code>, and optionally <code>id</code>, <code>voix</code>, <code>langue</code>, <code>fichier</code>. Without header: character, text, language, file;</li>\n<li>a JSON : a list of objects with the same fields, or <code>{&quot;lignes&quot;: [...]}</code>.</li>\n</ul>\n<p>Each line has a ID : its own, or its number (<code>0007</code>) if the list does not give it. Its jack is named this way (<code>COL-01.wav</code>) and the ID is in the results. Two lines cannot have the same ID : the second is indicated instead of overwriting the first.</p>\n<p>A character is found by their identifier, their name, an alias, or a piece of name that only they bear (« Vasric » finds « Sire Vasric d&#39;Aubrecourt »). If two characters correspond, the line is signaled instead of being given at random to one of them. The column <code>voix</code> designates a stable voice, in place of a character or in addition to them. A line without language takes that of the task; a task without language makes each character speak in their own. In another language, it is the voice configuration by language of the sheet that decides: their true English voice for English if they have one, otherwise their voice with their accent.</p>\n<p>In the tab:</p>\n<ol>\n<li>choose the file (Browse) or type the script, then the language, the map, and the lot size — Adapt to the free graphics memory is checked by default</li>\n<li>add if needed the characters of the task;</li>\n<li>Check the task: a table says, for each line, its ID, which character speaks and where it comes from (task or library), with which voice and in which language, or why it cannot be said. Nothing is generated and the graphics card is not used: check before paying;</li>\n<li>Start the task. If a task is already running, the button changes to Put the task in queue: tasks proceed one after another, and the list shows how many are waiting. An impossible replica (unknown character, missing voice) is noted and the rest continues.</li>\n</ol>\n<p>Each task has its folder in <code>data/batches/&lt;nom&gt;-&lt;date&gt;/</code>:</p>\n<p>personnages/          the characters that the task brought: fiches/, mondes/, voix-stables/ (each voice with its recording), import.json source.txt|csv|json   the list as you gave it, intact lot.json              the task as it was understood: each replica, its ID, who says it voix/                 a WAV per replica, named after its ID (COL-01..wav, 0007-….wav) resultats.json        what happened to each replica: ID, text, file, duration, voice and language used, or the error resultats.csv         the same thing, for a spreadsheet</p>\n<p>Results are written as they happen. A stopped task resumes (list of tasks, Resume) without redoing the already written replicas, with the characters it brought: on a pay-per-hour machine, nothing is paid twice. Checking what remains shows what the resume will do.</p>\n<p>Automatic size is measured, not guessed: a first batch of 4 replicas — the longest, thus the most expensive — measures the real cost of a replica on this card, and following batches are sized according to the remaining memory (up to 32). The worker is limited to the free graphics memory at the start: under Windows, a full card does not return an error but overflows silently in the RAM, which makes everything very slow; with this limit, a too large batch becomes an error, it is split in two and restarted. Replicas of similar length are grouped together to minimize waste.</p>\n<p>Measured on a RTX 3090 (24 GB), 16 cloned replicas, about 64 seconds of audio: one by one 76.5 seconds, by 4 26.4 seconds, by 8 16.0 seconds, automatically 15.8 seconds — 4.8 times faster. A cloned replica costs about 1.3 GB during its generation. To measure another card:</p>\n<p>A AI connected to MCP sends its list directly, without a file : operation <code>speak_batch</code> with <code>text</code> (script, CSV or JSON) or <code>items</code>, and <code>dry_run</code> to check first ; several tasks sent in sequence wait their turn. Everything that is read from the disk — a list in a file or character packets — passes through <code>speak_batch_file</code> (<code>file</code>, <code>personas</code>, <code>use_library</code>), reserved like the import to clients who have permission <code>filesystemExternal</code>.</p>\n<h3 id=\"personarp-dans-comfyui\">PersonaRP in ComfyUI<a class=\"heading-anchor\" href=\"#/en/guide-lisez-moi/personarp-dans-comfyui\" aria-label=\"Link to PersonaRP in ComfyUI\">#</a></h3><p>The Library tab › ComfyUI installs a library of nodes ComfyUI that use the tool: Install here next to your ComfyUI (Comfy Desktop installations are found automatically), or Install in this folder for another, then restart ComfyUI. They are in the category CyTools/PersonaRP:</p>\n<ul>\n<li>Character — the appearance and visual labels, ready for an image prompt;</li>\n<li>Dialogue — the character&#39;s response, with image, video, and scene negative prompts, the directive in JSON, audio if the character speaks, and the session to continue;</li>\n<li>Voice — text spoken with the character&#39;s voice, in their language or another (the voice configuration by language applies), output in AUDIO from ComfyUI;</li>\n<li>Scene prompts, Translate, Read a photo, Voice task;</li>\n<li>PersonaRP Operation (advanced) — any tool operation, parameters in JSON.</li>\n</ul>\n<p>The nodes never import the tool: ComfyUI keeps its Python, PersonaRP its own. They go through the local API of PersonaRP (only on <code>127.0.0.1</code>, with a token tucked into <code>data/settings</code>, never in a workflow). Opening ComfyUI starts nothing; the first node executed starts PersonaRP, and closing ComfyUI stops it. The progress bar of ComfyUI follows the work, and Stop cancels it. Nodes that use the GPU first unload the models of ComfyUI and then return the memory of PersonaRP (two settings, activated by default). Detailed instructions: <code>app/comfyui/cytools_personarp/LISEZ-MOI.md</code>.</p>\n<h3 id=\"les-taches-sur-google-colab\">Tasks on Google Colab<a class=\"heading-anchor\" href=\"#/en/guide-lisez-moi/les-taches-sur-google-colab\" aria-label=\"Link to Tasks on Google Colab\">#</a></h3><p>To run tasks on a GPU rented, a separate Colab project is created with <code>runtime/python/Scripts/python.exe app/build_colab.py</code>: it arrives in <code>..\\CyTools_PersonaRP_Colab</code>, ready to copy to Google Drive, with its notebook. It contains no models: on Colab, the tool downloads them themselves from the command line, they are recopied and verified on Drive, and the tool then re-reads them from Drive. Results are written to Drive as they are generated, and a cut task resumes where it left off. All is explained in the <code>LISEZ-MOI.md</code> of this project.</p>\n<p>The tool knows how to read its models and write its tasks elsewhere than in <code>data/</code>: environment variables <code>PERSONARP_MODELS_DIR</code> and <code>PERSONARP_BATCHES_DIR</code> (absolute paths). Tasks also have a precision setting: <code>auto</code> uses bfloat16 on cards that can calculate it (RTX 30/40, A100, L4) and float16 on the older ones (T4).</p>\n<h3 id=\"moteur-et-modeles\">Engine and Models<a class=\"heading-anchor\" href=\"#/en/guide-lisez-moi/moteur-et-modeles\" aria-label=\"Link to Engine and Models\">#</a></h3><p>The speech engine is private to this tool (about 8 GB) and installs from the Voice tab, like the five variants Qwen3-TTS and Whisper large-v3 turbo. Each capability has its own weights: cloning requires a Base variant, a predefined voice requires CustomVoice, and an invented voice requires VoiceDesign. The tool chooses on its own and warns you if it needs to replace it.</p>\n<p>Dictation (under the message field, Scene tab) records the microphone until you stop it (up to 2 minutes), then Whisper transcribes it: the words are added to the message, which you read before sending. The microphone used is the one chosen in the Voice tab (by default, the system&#39;s). Since the CLI or MCP, <code>transcribe</code> takes a WAV file: no operation opens the microphone, which is recorded only by a button in the window.</p>\n<h2 id=\"langue-de-l-interface\">Interface language<a class=\"heading-anchor\" href=\"#/en/guide-lisez-moi/langue-de-l-interface\" aria-label=\"Link to Interface language\">#</a></h2><p>The interface is in English by default and fully in French if you choose it in Options. Messages returned by an operation — an error, a note on the used voice, the status of an update — are written once in English, because the CLI and MCP share them; the window displays them translated, values included (e.g.,</p>\n<h2 id=\"modeles\">Models<a class=\"heading-anchor\" href=\"#/en/guide-lisez-moi/modeles\" aria-label=\"Link to Models\">#</a></h2><p>The Models tab shows the installation status, size, bytes already present, license, source, and pinned revision for each model. The license is accepted personally before any download. A download cancels and restarts; nothing is declared installed until its SHA-256 matches. The weights live in <code>data/models/llm</code>.</p>\n<p>Thirteen models are in the catalog, including two for vision; none are provided with the tool. The model choice, CPU or GPU NVIDIA, is made on the character sheet, Models tab. Speech models have their own list in the Voice tab.</p>\n<h2 id=\"mises-a-jour\">Updates<a class=\"heading-anchor\" href=\"#/en/guide-lisez-moi/mises-a-jour\" aria-label=\"Link to Updates\">#</a></h2><p>The tool deposit is <a href=\"https://github.com/MrMybal/CyTools_PersonaRP\" target=\"_blank\" rel=\"noopener noreferrer\">https://github.com/MrMybal/CyTools_PersonaRP</a>**. It is registered in <code>app/release.json</code>, which travels with the application: the Updates tab and the operation <code>update</code> use it by default (one can indicate another in the tab). The application, the engine, and the weights are three distinct flows; <code>data/</code> is never replaced, a update is verified before being activated at the next launch, and the previous version is kept for going back.</p>\n<p>For a update to be visible, the repository must be public (the tool reads GitHub without an identifier) and contain a release whose tag is the version of the tool (<code>v0.2.0</code> for version <code>0.2.0</code>), with a file <code>cytools-app.zip</code> containing the folder <code>app/</code>. As long as the repository is private or without a release, it clearly states so on the tab.</p>\n<h2 id=\"ou-sont-les-choses\">Where are the things<a class=\"heading-anchor\" href=\"#/en/guide-lisez-moi/ou-sont-les-choses\" aria-label=\"Link to Where are the things\">#</a></h2><p>Nothing is ever deleted by the tool: &#39;Put in Recycle Bin&#39; moves items to a subfolder <code>.trash</code> that you can reopen.</p>\n",
@@ -353,6 +461,108 @@
         }
       ],
       "anchors": [],
+      "searchSections": [
+        {
+          "anchor": "cytools-personarp-0-1-3",
+          "start": 20,
+          "end": 324
+        },
+        {
+          "anchor": "installer-la-version-binaire-windows-x64",
+          "start": 368,
+          "end": 980
+        },
+        {
+          "anchor": "premier-lancement",
+          "start": 996,
+          "end": 1628
+        },
+        {
+          "anchor": "ce-que-fait-l-outil",
+          "start": 1650,
+          "end": 3080
+        },
+        {
+          "anchor": "mondes-d-exemple",
+          "start": 3098,
+          "end": 3782
+        },
+        {
+          "anchor": "les-descriptions-d-image-de-video-et-de-mouvement",
+          "start": 3825,
+          "end": 4944
+        },
+        {
+          "anchor": "les-photos-de-personnage",
+          "start": 4964,
+          "end": 5306
+        },
+        {
+          "anchor": "extraire-la-description-visuelle",
+          "start": 5340,
+          "end": 6891
+        },
+        {
+          "anchor": "la-voix",
+          "start": 6904,
+          "end": 6990
+        },
+        {
+          "anchor": "creer-une-voix-stable",
+          "start": 7015,
+          "end": 8120
+        },
+        {
+          "anchor": "le-jeu-vocal",
+          "start": 8139,
+          "end": 9940
+        },
+        {
+          "anchor": "traduire-une-scene-et-l-entendre-dans-une-autre-langue",
+          "start": 9993,
+          "end": 13741
+        },
+        {
+          "anchor": "faire-dire-toute-une-liste-de-repliques-les-taches-de-l-onglet-lots",
+          "start": 13810,
+          "end": 19123
+        },
+        {
+          "anchor": "personarp-dans-comfyui",
+          "start": 19147,
+          "end": 20520
+        },
+        {
+          "anchor": "les-taches-sur-google-colab",
+          "start": 20545,
+          "end": 21403
+        },
+        {
+          "anchor": "moteur-et-modeles",
+          "start": 21424,
+          "end": 22218
+        },
+        {
+          "anchor": "langue-de-l-interface",
+          "start": 22240,
+          "end": 22550
+        },
+        {
+          "anchor": "modeles",
+          "start": 22560,
+          "end": 23099
+        },
+        {
+          "anchor": "mises-a-jour",
+          "start": 23110,
+          "end": 23902
+        },
+        {
+          "anchor": "ou-sont-les-choses",
+          "start": 23926,
+          "end": 24038
+        }
+      ],
       "languages": [],
       "code": "",
       "assets": [],
@@ -386,6 +596,18 @@
         }
       ],
       "anchors": [],
+      "searchSections": [
+        {
+          "anchor": "workflow",
+          "start": 237,
+          "end": 645
+        },
+        {
+          "anchor": "requirements",
+          "start": 678,
+          "end": 1043
+        }
+      ],
       "languages": [],
       "code": "",
       "assets": [],
@@ -403,15 +625,22 @@
       "section": "Guide",
       "order": 5,
       "parent": "overview",
-      "revision": "c5a40c7dbc70d66b",
+      "previous": "overview#getting-started",
+      "next": "guide-lisez-moi#premier-lancement",
+      "revision": "a452d5cff700f494",
       "locale": "en",
-      "html": "<h2 id=\"start\">Start the application<a class=\"heading-anchor\" href=\"#/en/installation/start\" aria-label=\"Link to Start the application\">#</a></h2><p>Open <code>CyTools_PersonaRP.exe</code> on Windows. If the private runtime is missing, follow the installation steps in <a href=\"#/en/guide-readme\">Features and installation</a>. Launchers and engine requirements differ by application; do not assume that a copied source folder is a portable installation.</p>\n<h2 id=\"models\">Engines and models<a class=\"heading-anchor\" href=\"#/en/installation/models\" aria-label=\"Link to Engines and models\">#</a></h2><p>Language models, image description and speech use separate compatible components. Choose a model that fits the selected CPU/GPU memory budget. Voice generation does not become available merely because a language model is loaded.</p>\n<p>Read the licence and source shown for each component before downloading. When access is restricted, open the official model page, obtain access with your account and authenticate locally. Do not paste credentials into generation settings.</p>\n<h2 id=\"storage\">Storage<a class=\"heading-anchor\" href=\"#/en/installation/storage\" aria-label=\"Link to Storage\">#</a></h2><p>Keep application data and model weights separate from the application files. Check the selected installation folder and available disk space before starting a large download. Changing a download-cache setting does not move existing models.</p>\n<h2 id=\"shared-models\">Shared models with CyModelHub<a class=\"heading-anchor\" href=\"#/en/installation/shared-models\" aria-label=\"Link to Shared models with CyModelHub\">#</a></h2><p>Install <a href=\"https://github.com/MrMybal/CyModelHub\" target=\"_blank\" rel=\"noopener noreferrer\">CyModelHub</a> separately to share\nmodels on this computer. At startup the application registers the persistent models\nit detects. A compatible, verified model can be used at its existing location.\nOpen <strong>Options → Shared models</strong> to see the last synchronization, review errors\nor refresh the catalogue. Existing models remain usable when the Hub is unavailable.</p>\n<p>Through CLI/MCP, use <code>model_hub_sync_status</code> to read the report, <code>model_hub_sync</code>\nto refresh and <code>model_hub_check</code> to check a model&#39;s availability and integrity.</p>\n",
-      "text": "Start the application # Open CyTools_PersonaRP.exe on Windows. If the private runtime is missing, follow the installation steps in Features and installation . Launchers and engine requirements differ by application; do not assume that a copied source folder is a portable installation. Engines and models # Language models, image description and speech use separate compatible components. Choose a model that fits the selected CPU/GPU memory budget. Voice generation does not become available merely because a language model is loaded. Read the licence and source shown for each component before downloading. When access is restricted, open the official model page, obtain access with your account and authenticate locally. Do not paste credentials into generation settings. Storage # Keep application data and model weights separate from the application files. Check the selected installation folder and available disk space before starting a large download. Changing a download-cache setting does not move existing models. Shared models with CyModelHub # Install CyModelHub separately to share models on this computer. At startup the application registers the persistent models it detects. A compatible, verified model can be used at its existing location. Open Options → Shared models to see the last synchronization, review errors or refresh the catalogue. Existing models remain usable when the Hub is unavailable. Through CLI/MCP, use model_hub_sync_status to read the report, model_hub_sync to refresh and model_hub_check to check a model's availability and integrity.",
+      "html": "<h2 id=\"start\">Start the application<a class=\"heading-anchor\" href=\"#/en/installation/start\" aria-label=\"Link to Start the application\">#</a></h2><p>Open <code>CyTools_PersonaRP.exe</code> on Windows. If the private runtime is missing, follow the installation steps in <a href=\"#/en/guide-readme\">Features and installation</a>. Launchers and engine requirements differ by application; do not assume that a copied source folder is a portable installation.</p>\n<h3 id=\"cyinstaller-releases\">Install and update with CyInstaller<a class=\"heading-anchor\" href=\"#/en/installation/cyinstaller-releases\" aria-label=\"Link to Install and update with CyInstaller\">#</a></h3><p>Get the Windows setup or the Linux .run/.deb from <a href=\"https://github.com/MrMybal/CyTools_PersonaRP/releases/latest\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Releases</a>. The complete portable ZIP contains its own updater and runs from a writable folder. Open <strong>Updates</strong> to use that copy’s local CyInstaller engine. It verifies GitHub downloads over HTTPS with SHA-256. The Debian package uses APT and keeps this Tool’s working data in the user’s XDG data directory. Use a separate directory for the first installation when replacing a release published before CyInstaller and keep an external backup of data.</p>\n<h2 id=\"models\">Engines and models<a class=\"heading-anchor\" href=\"#/en/installation/models\" aria-label=\"Link to Engines and models\">#</a></h2><p>Language models, image description and speech use separate compatible components. Choose a model that fits the selected CPU/GPU memory budget. Voice generation does not become available merely because a language model is loaded.</p>\n<p>Read the licence and source shown for each component before downloading. When access is restricted, open the official model page, obtain access with your account and authenticate locally. Do not paste credentials into generation settings.</p>\n<h2 id=\"storage\">Storage<a class=\"heading-anchor\" href=\"#/en/installation/storage\" aria-label=\"Link to Storage\">#</a></h2><p>Keep application data and model weights separate from the application files. Check the selected installation folder and available disk space before starting a large download. Changing a download-cache setting does not move existing models.</p>\n<h2 id=\"shared-models\">Shared models with CyModelHub<a class=\"heading-anchor\" href=\"#/en/installation/shared-models\" aria-label=\"Link to Shared models with CyModelHub\">#</a></h2><p>Install <a href=\"https://github.com/MrMybal/CyModelHub\" target=\"_blank\" rel=\"noopener noreferrer\">CyModelHub</a> separately to share\nmodels on this computer. At startup the application registers the persistent models\nit detects. A compatible, verified model can be used at its existing location.\nOpen <strong>Options → Shared models</strong> to see the last synchronization, review errors\nor refresh the catalogue. Existing models remain usable when the Hub is unavailable.</p>\n<p>Through CLI/MCP, use <code>model_hub_sync_status</code> to read the report, <code>model_hub_sync</code>\nto refresh and <code>model_hub_check</code> to check a model&#39;s availability and integrity.</p>\n",
+      "text": "Start the application # Open CyTools_PersonaRP.exe on Windows. If the private runtime is missing, follow the installation steps in Features and installation . Launchers and engine requirements differ by application; do not assume that a copied source folder is a portable installation. Install and update with CyInstaller # Get the Windows setup or the Linux .run/.deb from GitHub Releases . The complete portable ZIP contains its own updater and runs from a writable folder. Open Updates to use that copy’s local CyInstaller engine. It verifies GitHub downloads over HTTPS with SHA-256. The Debian package uses APT and keeps this Tool’s working data in the user’s XDG data directory. Use a separate directory for the first installation when replacing a release published before CyInstaller and keep an external backup of data. Engines and models # Language models, image description and speech use separate compatible components. Choose a model that fits the selected CPU/GPU memory budget. Voice generation does not become available merely because a language model is loaded. Read the licence and source shown for each component before downloading. When access is restricted, open the official model page, obtain access with your account and authenticate locally. Do not paste credentials into generation settings. Storage # Keep application data and model weights separate from the application files. Check the selected installation folder and available disk space before starting a large download. Changing a download-cache setting does not move existing models. Shared models with CyModelHub # Install CyModelHub separately to share models on this computer. At startup the application registers the persistent models it detects. A compatible, verified model can be used at its existing location. Open Options → Shared models to see the last synchronization, review errors or refresh the catalogue. Existing models remain usable when the Hub is unavailable. Through CLI/MCP, use model_hub_sync_status to read the report, model_hub_sync to refresh and model_hub_check to check a model's availability and integrity.",
       "headings": [
         {
           "id": "start",
           "text": "Start the application",
           "level": 2
+        },
+        {
+          "id": "cyinstaller-releases",
+          "text": "Install and update with CyInstaller",
+          "level": 3
         },
         {
           "id": "models",
@@ -430,11 +659,39 @@
         }
       ],
       "anchors": [],
+      "searchSections": [
+        {
+          "anchor": "start",
+          "start": 24,
+          "end": 285
+        },
+        {
+          "anchor": "cyinstaller-releases",
+          "start": 324,
+          "end": 827
+        },
+        {
+          "anchor": "models",
+          "start": 849,
+          "end": 1316
+        },
+        {
+          "anchor": "storage",
+          "start": 1327,
+          "end": 1566
+        },
+        {
+          "anchor": "shared-models",
+          "start": 1599,
+          "end": 2117
+        }
+      ],
       "languages": [],
       "code": "",
       "assets": [],
       "links": [
         "#/en/guide-readme",
+        "https://github.com/MrMybal/CyTools_PersonaRP/releases/latest",
         "https://github.com/MrMybal/CyModelHub"
       ],
       "kind": "guide"
@@ -463,6 +720,18 @@
         }
       ],
       "anchors": [],
+      "searchSections": [
+        {
+          "anchor": "application",
+          "start": 28,
+          "end": 229
+        },
+        {
+          "anchor": "models",
+          "start": 260,
+          "end": 490
+        }
+      ],
       "languages": [],
       "code": "",
       "assets": [],
@@ -499,6 +768,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 206,
+          "end": 587
+        },
+        {
+          "anchor": "returns",
+          "start": 598,
+          "end": 782
+        },
+        {
+          "anchor": "behaviour",
+          "start": 806,
+          "end": 998
+        }
       ],
       "languages": [
         "powershell"
@@ -539,6 +825,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 159,
+          "end": 776
+        },
+        {
+          "anchor": "returns",
+          "start": 787,
+          "end": 959
+        },
+        {
+          "anchor": "behaviour",
+          "start": 983,
+          "end": 1168
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -577,6 +880,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 206,
+          "end": 1321
+        },
+        {
+          "anchor": "returns",
+          "start": 1332,
+          "end": 1884
+        },
+        {
+          "anchor": "behaviour",
+          "start": 1908,
+          "end": 2090
+        }
       ],
       "languages": [
         "powershell"
@@ -617,6 +937,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 183,
+          "end": 1673
+        },
+        {
+          "anchor": "returns",
+          "start": 1684,
+          "end": 2053
+        },
+        {
+          "anchor": "behaviour",
+          "start": 2077,
+          "end": 2251
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -655,6 +992,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 266,
+          "end": 1149
+        },
+        {
+          "anchor": "returns",
+          "start": 1160,
+          "end": 1681
+        },
+        {
+          "anchor": "behaviour",
+          "start": 1705,
+          "end": 1891
+        }
       ],
       "languages": [
         "powershell"
@@ -695,6 +1049,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 250,
+          "end": 1677
+        },
+        {
+          "anchor": "returns",
+          "start": 1688,
+          "end": 2603
+        },
+        {
+          "anchor": "behaviour",
+          "start": 2627,
+          "end": 2799
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -733,6 +1104,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 190,
+          "end": 848
+        },
+        {
+          "anchor": "returns",
+          "start": 859,
+          "end": 1033
+        },
+        {
+          "anchor": "behaviour",
+          "start": 1057,
+          "end": 1239
+        }
       ],
       "languages": [
         "powershell"
@@ -773,6 +1161,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 176,
+          "end": 270
+        },
+        {
+          "anchor": "returns",
+          "start": 281,
+          "end": 503
+        },
+        {
+          "anchor": "behaviour",
+          "start": 527,
+          "end": 718
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -811,6 +1216,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 92,
+          "end": 226
+        },
+        {
+          "anchor": "returns",
+          "start": 237,
+          "end": 414
+        },
+        {
+          "anchor": "behaviour",
+          "start": 438,
+          "end": 623
+        }
       ],
       "languages": [
         "powershell"
@@ -851,6 +1273,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 254,
+          "end": 1333
+        },
+        {
+          "anchor": "returns",
+          "start": 1344,
+          "end": 1646
+        },
+        {
+          "anchor": "behaviour",
+          "start": 1670,
+          "end": 1861
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -889,6 +1328,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 44,
+          "end": 176
+        },
+        {
+          "anchor": "returns",
+          "start": 187,
+          "end": 362
+        },
+        {
+          "anchor": "behaviour",
+          "start": 386,
+          "end": 569
+        }
       ],
       "languages": [
         "powershell"
@@ -929,6 +1385,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 492,
+          "end": 1122
+        },
+        {
+          "anchor": "returns",
+          "start": 1133,
+          "end": 1690
+        },
+        {
+          "anchor": "behaviour",
+          "start": 1714,
+          "end": 1896
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -967,6 +1440,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 94,
+          "end": 186
+        },
+        {
+          "anchor": "returns",
+          "start": 197,
+          "end": 557
+        },
+        {
+          "anchor": "behaviour",
+          "start": 581,
+          "end": 765
+        }
       ],
       "languages": [
         "powershell"
@@ -1007,6 +1497,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 55,
+          "end": 300
+        },
+        {
+          "anchor": "returns",
+          "start": 311,
+          "end": 400
+        },
+        {
+          "anchor": "behaviour",
+          "start": 424,
+          "end": 608
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -1045,6 +1552,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 50,
+          "end": 214
+        },
+        {
+          "anchor": "returns",
+          "start": 225,
+          "end": 357
+        },
+        {
+          "anchor": "behaviour",
+          "start": 381,
+          "end": 569
+        }
       ],
       "languages": [
         "powershell"
@@ -1085,6 +1609,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 241,
+          "end": 743
+        },
+        {
+          "anchor": "returns",
+          "start": 754,
+          "end": 1078
+        },
+        {
+          "anchor": "behaviour",
+          "start": 1102,
+          "end": 1292
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -1123,6 +1664,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 49,
+          "end": 141
+        },
+        {
+          "anchor": "returns",
+          "start": 152,
+          "end": 274
+        },
+        {
+          "anchor": "behaviour",
+          "start": 298,
+          "end": 489
+        }
       ],
       "languages": [
         "powershell"
@@ -1163,6 +1721,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 39,
+          "end": 147
+        },
+        {
+          "anchor": "returns",
+          "start": 158,
+          "end": 349
+        },
+        {
+          "anchor": "behaviour",
+          "start": 373,
+          "end": 555
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -1201,6 +1776,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 61,
+          "end": 232
+        },
+        {
+          "anchor": "returns",
+          "start": 243,
+          "end": 366
+        },
+        {
+          "anchor": "behaviour",
+          "start": 390,
+          "end": 572
+        }
       ],
       "languages": [
         "powershell"
@@ -1241,6 +1833,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 51,
+          "end": 157
+        },
+        {
+          "anchor": "returns",
+          "start": 168,
+          "end": 344
+        },
+        {
+          "anchor": "behaviour",
+          "start": 368,
+          "end": 548
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -1279,6 +1888,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 162,
+          "end": 310
+        },
+        {
+          "anchor": "returns",
+          "start": 321,
+          "end": 491
+        },
+        {
+          "anchor": "behaviour",
+          "start": 515,
+          "end": 705
+        }
       ],
       "languages": [
         "powershell"
@@ -1319,6 +1945,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 417,
+          "end": 667
+        },
+        {
+          "anchor": "returns",
+          "start": 678,
+          "end": 993
+        },
+        {
+          "anchor": "behaviour",
+          "start": 1017,
+          "end": 1213
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -1357,6 +2000,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 137,
+          "end": 254
+        },
+        {
+          "anchor": "returns",
+          "start": 265,
+          "end": 442
+        },
+        {
+          "anchor": "behaviour",
+          "start": 466,
+          "end": 639
+        }
       ],
       "languages": [
         "powershell"
@@ -1397,6 +2057,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 123,
+          "end": 281
+        },
+        {
+          "anchor": "returns",
+          "start": 292,
+          "end": 470
+        },
+        {
+          "anchor": "behaviour",
+          "start": 494,
+          "end": 666
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -1435,6 +2112,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 185,
+          "end": 279
+        },
+        {
+          "anchor": "returns",
+          "start": 290,
+          "end": 462
+        },
+        {
+          "anchor": "behaviour",
+          "start": 486,
+          "end": 667
+        }
       ],
       "languages": [
         "powershell"
@@ -1475,6 +2169,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 97,
+          "end": 255
+        },
+        {
+          "anchor": "returns",
+          "start": 266,
+          "end": 444
+        },
+        {
+          "anchor": "behaviour",
+          "start": 468,
+          "end": 648
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -1513,6 +2224,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 46,
+          "end": 163
+        },
+        {
+          "anchor": "returns",
+          "start": 174,
+          "end": 251
+        },
+        {
+          "anchor": "behaviour",
+          "start": 275,
+          "end": 468
+        }
       ],
       "languages": [
         "powershell"
@@ -1553,6 +2281,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 100,
+          "end": 217
+        },
+        {
+          "anchor": "returns",
+          "start": 228,
+          "end": 352
+        },
+        {
+          "anchor": "behaviour",
+          "start": 376,
+          "end": 559
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -1591,6 +2336,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 313,
+          "end": 430
+        },
+        {
+          "anchor": "returns",
+          "start": 441,
+          "end": 566
+        },
+        {
+          "anchor": "behaviour",
+          "start": 590,
+          "end": 774
+        }
       ],
       "languages": [
         "powershell"
@@ -1631,6 +2393,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 131,
+          "end": 238
+        },
+        {
+          "anchor": "returns",
+          "start": 249,
+          "end": 325
+        },
+        {
+          "anchor": "behaviour",
+          "start": 349,
+          "end": 531
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -1669,6 +2448,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 89,
+          "end": 181
+        },
+        {
+          "anchor": "returns",
+          "start": 192,
+          "end": 315
+        },
+        {
+          "anchor": "behaviour",
+          "start": 339,
+          "end": 518
+        }
       ],
       "languages": [
         "powershell"
@@ -1709,6 +2505,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 58,
+          "end": 163
+        },
+        {
+          "anchor": "returns",
+          "start": 174,
+          "end": 252
+        },
+        {
+          "anchor": "behaviour",
+          "start": 276,
+          "end": 460
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -1747,6 +2560,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 48,
+          "end": 155
+        },
+        {
+          "anchor": "returns",
+          "start": 166,
+          "end": 244
+        },
+        {
+          "anchor": "behaviour",
+          "start": 268,
+          "end": 452
+        }
       ],
       "languages": [
         "powershell"
@@ -1787,6 +2617,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 83,
+          "end": 175
+        },
+        {
+          "anchor": "returns",
+          "start": 186,
+          "end": 357
+        },
+        {
+          "anchor": "behaviour",
+          "start": 381,
+          "end": 566
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -1825,6 +2672,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 63,
+          "end": 170
+        },
+        {
+          "anchor": "returns",
+          "start": 181,
+          "end": 257
+        },
+        {
+          "anchor": "behaviour",
+          "start": 281,
+          "end": 463
+        }
       ],
       "languages": [
         "powershell"
@@ -1865,6 +2729,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 33,
+          "end": 150
+        },
+        {
+          "anchor": "returns",
+          "start": 161,
+          "end": 237
+        },
+        {
+          "anchor": "behaviour",
+          "start": 261,
+          "end": 443
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -1903,6 +2784,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 47,
+          "end": 192
+        },
+        {
+          "anchor": "returns",
+          "start": 203,
+          "end": 323
+        },
+        {
+          "anchor": "behaviour",
+          "start": 347,
+          "end": 538
+        }
       ],
       "languages": [
         "powershell"
@@ -1943,6 +2841,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 56,
+          "end": 221
+        },
+        {
+          "anchor": "returns",
+          "start": 232,
+          "end": 353
+        },
+        {
+          "anchor": "behaviour",
+          "start": 377,
+          "end": 559
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -1981,6 +2896,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 50,
+          "end": 158
+        },
+        {
+          "anchor": "returns",
+          "start": 169,
+          "end": 248
+        },
+        {
+          "anchor": "behaviour",
+          "start": 272,
+          "end": 460
+        }
       ],
       "languages": [
         "powershell"
@@ -2021,6 +2953,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 146,
+          "end": 561
+        },
+        {
+          "anchor": "returns",
+          "start": 572,
+          "end": 790
+        },
+        {
+          "anchor": "behaviour",
+          "start": 814,
+          "end": 999
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -2059,6 +3008,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 68,
+          "end": 185
+        },
+        {
+          "anchor": "returns",
+          "start": 196,
+          "end": 276
+        },
+        {
+          "anchor": "behaviour",
+          "start": 300,
+          "end": 484
+        }
       ],
       "languages": [
         "powershell"
@@ -2099,6 +3065,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 156,
+          "end": 500
+        },
+        {
+          "anchor": "returns",
+          "start": 511,
+          "end": 647
+        },
+        {
+          "anchor": "behaviour",
+          "start": 671,
+          "end": 850
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -2137,6 +3120,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 77,
+          "end": 169
+        },
+        {
+          "anchor": "returns",
+          "start": 180,
+          "end": 299
+        },
+        {
+          "anchor": "behaviour",
+          "start": 323,
+          "end": 517
+        }
       ],
       "languages": [
         "powershell"
@@ -2177,6 +3177,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 83,
+          "end": 248
+        },
+        {
+          "anchor": "returns",
+          "start": 259,
+          "end": 444
+        },
+        {
+          "anchor": "behaviour",
+          "start": 468,
+          "end": 659
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -2215,6 +3232,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 89,
+          "end": 197
+        },
+        {
+          "anchor": "returns",
+          "start": 208,
+          "end": 327
+        },
+        {
+          "anchor": "behaviour",
+          "start": 351,
+          "end": 536
+        }
       ],
       "languages": [
         "powershell"
@@ -2255,6 +3289,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 89,
+          "end": 260
+        },
+        {
+          "anchor": "returns",
+          "start": 271,
+          "end": 390
+        },
+        {
+          "anchor": "behaviour",
+          "start": 414,
+          "end": 599
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -2293,6 +3344,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 224,
+          "end": 882
+        },
+        {
+          "anchor": "returns",
+          "start": 893,
+          "end": 1159
+        },
+        {
+          "anchor": "behaviour",
+          "start": 1183,
+          "end": 1365
+        }
       ],
       "languages": [
         "powershell"
@@ -2333,6 +3401,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 87,
+          "end": 178
+        },
+        {
+          "anchor": "returns",
+          "start": 189,
+          "end": 308
+        },
+        {
+          "anchor": "behaviour",
+          "start": 332,
+          "end": 515
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -2371,6 +3456,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 81,
+          "end": 187
+        },
+        {
+          "anchor": "returns",
+          "start": 198,
+          "end": 317
+        },
+        {
+          "anchor": "behaviour",
+          "start": 341,
+          "end": 524
+        }
       ],
       "languages": [
         "powershell"
@@ -2411,6 +3513,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 90,
+          "end": 259
+        },
+        {
+          "anchor": "returns",
+          "start": 270,
+          "end": 409
+        },
+        {
+          "anchor": "behaviour",
+          "start": 433,
+          "end": 619
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -2449,6 +3568,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 137,
+          "end": 744
+        },
+        {
+          "anchor": "returns",
+          "start": 755,
+          "end": 832
+        },
+        {
+          "anchor": "behaviour",
+          "start": 856,
+          "end": 1048
+        }
       ],
       "languages": [
         "powershell"
@@ -2489,6 +3625,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 87,
+          "end": 177
+        },
+        {
+          "anchor": "returns",
+          "start": 188,
+          "end": 415
+        },
+        {
+          "anchor": "behaviour",
+          "start": 439,
+          "end": 622
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -2527,6 +3680,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 46,
+          "end": 134
+        },
+        {
+          "anchor": "returns",
+          "start": 145,
+          "end": 370
+        },
+        {
+          "anchor": "behaviour",
+          "start": 394,
+          "end": 575
+        }
       ],
       "languages": [
         "powershell"
@@ -2567,6 +3737,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 168,
+          "end": 466
+        },
+        {
+          "anchor": "returns",
+          "start": 477,
+          "end": 813
+        },
+        {
+          "anchor": "behaviour",
+          "start": 837,
+          "end": 1021
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -2605,6 +3792,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 132,
+          "end": 426
+        },
+        {
+          "anchor": "returns",
+          "start": 437,
+          "end": 526
+        },
+        {
+          "anchor": "behaviour",
+          "start": 550,
+          "end": 733
+        }
       ],
       "languages": [
         "powershell"
@@ -2645,6 +3849,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 176,
+          "end": 495
+        },
+        {
+          "anchor": "returns",
+          "start": 506,
+          "end": 730
+        },
+        {
+          "anchor": "behaviour",
+          "start": 754,
+          "end": 946
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -2683,6 +3904,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 1139,
+          "end": 2492
+        },
+        {
+          "anchor": "returns",
+          "start": 2503,
+          "end": 3194
+        },
+        {
+          "anchor": "behaviour",
+          "start": 3218,
+          "end": 3406
+        }
       ],
       "languages": [
         "powershell"
@@ -2723,6 +3961,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 1163,
+          "end": 2380
+        },
+        {
+          "anchor": "returns",
+          "start": 2391,
+          "end": 3082
+        },
+        {
+          "anchor": "behaviour",
+          "start": 3106,
+          "end": 3285
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -2761,6 +4016,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 265,
+          "end": 1275
+        },
+        {
+          "anchor": "returns",
+          "start": 1286,
+          "end": 1956
+        },
+        {
+          "anchor": "behaviour",
+          "start": 1980,
+          "end": 2158
+        }
       ],
       "languages": [
         "powershell"
@@ -2801,6 +4073,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 199,
+          "end": 1218
+        },
+        {
+          "anchor": "returns",
+          "start": 1229,
+          "end": 1848
+        },
+        {
+          "anchor": "behaviour",
+          "start": 1872,
+          "end": 2045
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -2839,6 +4128,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 91,
+          "end": 389
+        },
+        {
+          "anchor": "returns",
+          "start": 400,
+          "end": 672
+        },
+        {
+          "anchor": "behaviour",
+          "start": 696,
+          "end": 878
+        }
       ],
       "languages": [
         "powershell"
@@ -2879,6 +4185,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 1079,
+          "end": 2950
+        },
+        {
+          "anchor": "returns",
+          "start": 2961,
+          "end": 3920
+        },
+        {
+          "anchor": "behaviour",
+          "start": 3944,
+          "end": 4121
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -2917,6 +4240,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 171,
+          "end": 444
+        },
+        {
+          "anchor": "returns",
+          "start": 455,
+          "end": 627
+        },
+        {
+          "anchor": "behaviour",
+          "start": 651,
+          "end": 839
+        }
       ],
       "languages": [
         "powershell"
@@ -2957,6 +4297,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 84,
+          "end": 201
+        },
+        {
+          "anchor": "returns",
+          "start": 212,
+          "end": 290
+        },
+        {
+          "anchor": "behaviour",
+          "start": 314,
+          "end": 497
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -2995,6 +4352,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 154,
+          "end": 489
+        },
+        {
+          "anchor": "returns",
+          "start": 500,
+          "end": 683
+        },
+        {
+          "anchor": "behaviour",
+          "start": 707,
+          "end": 874
+        }
       ],
       "languages": [
         "powershell"
@@ -3035,6 +4409,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 84,
+          "end": 192
+        },
+        {
+          "anchor": "returns",
+          "start": 203,
+          "end": 283
+        },
+        {
+          "anchor": "behaviour",
+          "start": 307,
+          "end": 499
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -3073,6 +4464,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 148,
+          "end": 239
+        },
+        {
+          "anchor": "returns",
+          "start": 250,
+          "end": 414
+        },
+        {
+          "anchor": "behaviour",
+          "start": 438,
+          "end": 621
+        }
       ],
       "languages": [
         "powershell"
@@ -3131,6 +4539,38 @@
         "L3",
         "code-2-L1",
         "code-3-L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "cli",
+          "start": 15,
+          "end": 349
+        },
+        {
+          "anchor": "mcp",
+          "start": 356,
+          "end": 561
+        },
+        {
+          "anchor": "task-files",
+          "start": 575,
+          "end": 779
+        },
+        {
+          "anchor": "operations",
+          "start": 793,
+          "end": 1788
+        },
+        {
+          "anchor": "native-communication",
+          "start": 1812,
+          "end": 2796
+        },
+        {
+          "anchor": "local-mcp-access",
+          "start": 2816,
+          "end": 4526
+        }
       ],
       "languages": [
         "powershell"
@@ -3214,10 +4654,12 @@
       "description": "Create persistent characters, worlds and relationships, then run roleplay conversations with local language models. Separate assistant conversations, images, translation and voice tools complement the character workflow.",
       "section": "Guide",
       "order": 0,
-      "revision": "729d28c81867d336",
+      "previous": "",
+      "next": "installation#start",
+      "revision": "66402c11b8c28a72",
       "locale": "en",
-      "html": "<p>Create persistent characters, worlds and relationships, then run roleplay conversations with local language models. Separate assistant conversations, images, translation and voice tools complement the character workflow.</p>\n<h2 id=\"getting-started\">Getting started<a class=\"heading-anchor\" href=\"#/en/overview/getting-started\" aria-label=\"Link to Getting started\">#</a></h2><ol>\n<li>Install a supported language model and select its compute backend. Open or create a character and, when needed, its world.</li>\n<li>Edit the character sheet, relationships and memory, then start a session. Inspect proposals before applying them to stored character data.</li>\n<li>Use the Assistant workspace for a conversation outside roleplay. Install a voice engine separately when you want spoken dialogue or voice batches.</li>\n</ol>\n<p><a href=\"#/en/guide-lisez-moi\">Read the user guide</a>.</p>\n<h2 id=\"topics\">Choose a topic<a class=\"heading-anchor\" href=\"#/en/overview/topics\" aria-label=\"Link to Choose a topic\">#</a></h2><ul>\n<li><a href=\"#/en/installation\">Installation and models</a></li>\n<li><a href=\"#/en/settings\">Settings and saved configurations</a></li>\n<li><a href=\"#/en/troubleshooting\">Troubleshooting</a></li>\n<li><a href=\"#/en/operations\">Automation and API</a></li>\n</ul>\n",
-      "text": "Create persistent characters, worlds and relationships, then run roleplay conversations with local language models. Separate assistant conversations, images, translation and voice tools complement the character workflow. Getting started # Install a supported language model and select its compute backend. Open or create a character and, when needed, its world. Edit the character sheet, relationships and memory, then start a session. Inspect proposals before applying them to stored character data. Use the Assistant workspace for a conversation outside roleplay. Install a voice engine separately when you want spoken dialogue or voice batches. Read the user guide . Choose a topic # Installation and models Settings and saved configurations Troubleshooting Automation and API",
+      "html": "<p>Create persistent characters, worlds and relationships, then run roleplay conversations with local language models. Separate assistant conversations, images, translation and voice tools complement the character workflow.</p>\n<h2 id=\"getting-started\">Getting started<a class=\"heading-anchor\" href=\"#/en/overview/getting-started\" aria-label=\"Link to Getting started\">#</a></h2><p>Work through this sequence with a short or disposable example before running a large job.</p>\n<ol class=\"content-steps\" role=\"list\"><li><strong class=\"step-title\">Set up the character</strong><p>Install a supported language model and select its compute backend. Open or create a character and, when needed, its world.</p>\n<div class=\"step-result\"><strong>Expected result</strong><p>An installed model can be selected for the character or assistant.</p>\n</div><details class=\"step-troubleshooting\"><summary>If this step fails</summary><div><p>Open <strong>Models</strong> and verify the conversation engine before creating a session.</p>\n</div></details></li><li><strong class=\"step-title\">Start a roleplay session</strong><p>Edit the character sheet, relationships and memory, then start a session. Inspect proposals before applying them to stored character data.</p>\n<div class=\"step-result\"><strong>Expected result</strong><p>The selected character and world provide the conversation context.</p>\n</div></li><li><strong class=\"step-title\">Try the assistant or add speech</strong><p>Use the Assistant workspace for a conversation outside roleplay. Install a voice engine separately when you want spoken dialogue or voice batches.</p>\n<div class=\"step-result\"><strong>Expected result</strong><p>The assistant can hold a separate conversation. Voice features use their own installed engine.</p>\n</div></li></ol><figure class=\"diagram\"><svg role=\"img\" aria-label=\"First workflow\" aria-describedby=\"diagram-description-overview-0\" viewBox=\"0 0 800 100\" width=\"800\" height=\"100\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arrow-overview-0\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10Z\" style=\"fill:var(--accent,#278169);stroke:none\"/></marker></defs><path d=\"M210 31L285 31\" marker-end=\"url(#arrow-overview-0)\"/><path d=\"M495 31L570 31\" marker-end=\"url(#arrow-overview-0)\"/><rect x=\"0\" y=\"0\" width=\"210\" height=\"62\" rx=\"8\"/><text text-anchor=\"middle\" font-weight=\"600\"><tspan x=\"105\" y=\"35\">Set up the character</tspan></text><rect x=\"285\" y=\"0\" width=\"210\" height=\"62\" rx=\"8\"/><text text-anchor=\"middle\" font-weight=\"600\"><tspan x=\"390\" y=\"35\">Start a roleplay session</tspan></text><rect x=\"570\" y=\"0\" width=\"210\" height=\"62\" rx=\"8\"/><text text-anchor=\"middle\" font-weight=\"600\"><tspan x=\"675\" y=\"27\">Try the assistant or add</tspan><tspan x=\"675\" y=\"43\">speech</tspan></text></svg><figcaption>First workflow</figcaption><details class=\"diagram-description\" id=\"diagram-description-overview-0\"><summary>Read the diagram explanation</summary><p>See what comes before the first result.</p><p>Elements: Set up the character · Start a roleplay session · Try the assistant or add speech</p><ol><li>Set up the character → Start a roleplay session</li><li>Start a roleplay session → Try the assistant or add speech</li></ol></details></figure><p><a href=\"#/en/guide-lisez-moi\">Read the user guide</a>.</p>\n<h2 id=\"topics\">Choose a topic<a class=\"heading-anchor\" href=\"#/en/overview/topics\" aria-label=\"Link to Choose a topic\">#</a></h2><ul>\n<li><a href=\"#/en/installation\">Installation and models</a></li>\n<li><a href=\"#/en/settings\">Settings and saved configurations</a></li>\n<li><a href=\"#/en/troubleshooting\">Troubleshooting</a></li>\n<li><a href=\"#/en/operations\">Automation and API</a></li>\n</ul>\n",
+      "text": "Create persistent characters, worlds and relationships, then run roleplay conversations with local language models. Separate assistant conversations, images, translation and voice tools complement the character workflow. Getting started # Work through this sequence with a short or disposable example before running a large job. Set up the character Install a supported language model and select its compute backend. Open or create a character and, when needed, its world. Expected result An installed model can be selected for the character or assistant. If this step fails Open Models and verify the conversation engine before creating a session. Start a roleplay session Edit the character sheet, relationships and memory, then start a session. Inspect proposals before applying them to stored character data. Expected result The selected character and world provide the conversation context. Try the assistant or add speech Use the Assistant workspace for a conversation outside roleplay. Install a voice engine separately when you want spoken dialogue or voice batches. Expected result The assistant can hold a separate conversation. Voice features use their own installed engine. Set up the character Start a roleplay session Try the assistant or add speech First workflow Read the diagram explanation See what comes before the first result. Elements: Set up the character · Start a roleplay session · Try the assistant or add speech Set up the character → Start a roleplay session Start a roleplay session → Try the assistant or add speech Read the user guide . Choose a topic # Installation and models Settings and saved configurations Troubleshooting Automation and API",
       "headings": [
         {
           "id": "getting-started",
@@ -3231,6 +4673,18 @@
         }
       ],
       "anchors": [],
+      "searchSections": [
+        {
+          "anchor": "getting-started",
+          "start": 239,
+          "end": 1568
+        },
+        {
+          "anchor": "topics",
+          "start": 1586,
+          "end": 1678
+        }
+      ],
       "languages": [],
       "code": "",
       "assets": [],
@@ -3265,7 +4719,7 @@
         "assets/6d746dc339bce1f4.png"
       ],
       "links": [],
-      "kind": "media"
+      "kind": "guide"
     },
     {
       "id": "settings",
@@ -3296,6 +4750,23 @@
         }
       ],
       "anchors": [],
+      "searchSections": [
+        {
+          "anchor": "appearance",
+          "start": 13,
+          "end": 208
+        },
+        {
+          "anchor": "configurations",
+          "start": 225,
+          "end": 618
+        },
+        {
+          "anchor": "help",
+          "start": 637,
+          "end": 848
+        }
+      ],
       "languages": [],
       "code": "",
       "assets": [],
@@ -3309,11 +4780,18 @@
       "section": "Guide",
       "order": 70,
       "parent": "overview",
-      "revision": "098183211ad5bb4f",
+      "previous": "guide-lisez-moi",
+      "next": "",
+      "revision": "902afb47c411e3bb",
       "locale": "en",
-      "html": "<h2 id=\"installation\">A model or engine is unavailable<a class=\"heading-anchor\" href=\"#/en/troubleshooting/installation\" aria-label=\"Link to A model or engine is unavailable\">#</a></h2><p>Check the installation status of the selected backend, not just whether a folder exists. Complete missing downloads, confirm the model format and check its hardware requirements. For restricted models, obtain access on the official site before retrying.</p>\n<h2 id=\"jobs\">A job fails or takes too long<a class=\"heading-anchor\" href=\"#/en/troubleshooting/jobs\" aria-label=\"Link to A job fails or takes too long\">#</a></h2><p>Open the application log and read the latest error. Select the relevant lines and copy them, or copy the complete log when reporting a problem. Check source paths, free disk space and RAM/VRAM. Cancel a running job through the application and allow its worker to stop before changing or removing its files.</p>\n<h2 id=\"outputs\">Keep the output<a class=\"heading-anchor\" href=\"#/en/troubleshooting/outputs\" aria-label=\"Link to Keep the output\">#</a></h2><p>Open or export the result before ending an AI task. Temporary task files can be cleaned up when the task finishes. Keep wanted outputs in a separate destination; do not use the Tool’s private job folder as permanent project storage.</p>\n",
-      "text": "A model or engine is unavailable # Check the installation status of the selected backend, not just whether a folder exists. Complete missing downloads, confirm the model format and check its hardware requirements. For restricted models, obtain access on the official site before retrying. A job fails or takes too long # Open the application log and read the latest error. Select the relevant lines and copy them, or copy the complete log when reporting a problem. Check source paths, free disk space and RAM/VRAM. Cancel a running job through the application and allow its worker to stop before changing or removing its files. Keep the output # Open or export the result before ending an AI task. Temporary task files can be cleaned up when the task finishes. Keep wanted outputs in a separate destination; do not use the Tool’s private job folder as permanent project storage.",
+      "html": "<h2 id=\"first-check\">Text replies work but playback is missing<a class=\"heading-anchor\" href=\"#/en/troubleshooting/first-check\" aria-label=\"Link to Text replies work but playback is missing\">#</a></h2><p>Check the voice engine and the required speech model in <strong>Voice</strong>. Select a voice and generate a short line before attempting a batch.</p>\n<h2 id=\"installation\">A model or engine is unavailable<a class=\"heading-anchor\" href=\"#/en/troubleshooting/installation\" aria-label=\"Link to A model or engine is unavailable\">#</a></h2><p>Check the installation status of the selected backend, not just whether a folder exists. Complete missing downloads, confirm the model format and check its hardware requirements. For restricted models, obtain access on the official site before retrying.</p>\n<h2 id=\"jobs\">A job fails or takes too long<a class=\"heading-anchor\" href=\"#/en/troubleshooting/jobs\" aria-label=\"Link to A job fails or takes too long\">#</a></h2><p>Open the application log and read the latest error. Select the relevant lines and copy them, or copy the complete log when reporting a problem. Check source paths, free disk space and RAM/VRAM. Cancel a running job through the application and allow its worker to stop before changing or removing its files.</p>\n<h2 id=\"outputs\">Keep the output<a class=\"heading-anchor\" href=\"#/en/troubleshooting/outputs\" aria-label=\"Link to Keep the output\">#</a></h2><p>Open or export the result before ending an AI task. Temporary task files can be cleaned up when the task finishes. Keep wanted outputs in a separate destination; do not use the Tool’s private job folder as permanent project storage.</p>\n",
+      "text": "Text replies work but playback is missing # Check the voice engine and the required speech model in Voice . Select a voice and generate a short line before attempting a batch. A model or engine is unavailable # Check the installation status of the selected backend, not just whether a folder exists. Complete missing downloads, confirm the model format and check its hardware requirements. For restricted models, obtain access on the official site before retrying. A job fails or takes too long # Open the application log and read the latest error. Select the relevant lines and copy them, or copy the complete log when reporting a problem. Check source paths, free disk space and RAM/VRAM. Cancel a running job through the application and allow its worker to stop before changing or removing its files. Keep the output # Open or export the result before ending an AI task. Temporary task files can be cleaned up when the task finishes. Keep wanted outputs in a separate destination; do not use the Tool’s private job folder as permanent project storage.",
       "headings": [
+        {
+          "id": "first-check",
+          "text": "Text replies work but playback is missing",
+          "level": 2
+        },
         {
           "id": "installation",
           "text": "A model or engine is unavailable",
@@ -3331,6 +4809,28 @@
         }
       ],
       "anchors": [],
+      "searchSections": [
+        {
+          "anchor": "first-check",
+          "start": 44,
+          "end": 175
+        },
+        {
+          "anchor": "installation",
+          "start": 211,
+          "end": 464
+        },
+        {
+          "anchor": "jobs",
+          "start": 497,
+          "end": 803
+        },
+        {
+          "anchor": "outputs",
+          "start": 822,
+          "end": 1054
+        }
+      ],
       "languages": [],
       "code": "",
       "assets": [],
@@ -3386,6 +4886,43 @@
         }
       ],
       "anchors": [],
+      "searchSections": [
+        {
+          "anchor": "cytools-personarp-sur-google-colab-taches-de-voix",
+          "start": 54,
+          "end": 625
+        },
+        {
+          "anchor": "mise-en-place-une-fois",
+          "start": 653,
+          "end": 935
+        },
+        {
+          "anchor": "deroule-d-une-session",
+          "start": 960,
+          "end": 2470
+        },
+        {
+          "anchor": "une-tache",
+          "start": 2483,
+          "end": 3690
+        },
+        {
+          "anchor": "les-resultats",
+          "start": 3707,
+          "end": 4415
+        },
+        {
+          "anchor": "plusieurs-repliques-a-la-fois",
+          "start": 4448,
+          "end": 4802
+        },
+        {
+          "anchor": "ce-qui-a-ete-verifie-et-ce-qui-ne-l-a-pas-ete",
+          "start": 4852,
+          "end": 5995
+        }
+      ],
       "languages": [],
       "code": "",
       "assets": [],
@@ -3439,6 +4976,38 @@
         }
       ],
       "anchors": [],
+      "searchSections": [
+        {
+          "anchor": "nodes-cytools-personarp-pour-comfyui",
+          "start": 39,
+          "end": 290
+        },
+        {
+          "anchor": "installation",
+          "start": 306,
+          "end": 854
+        },
+        {
+          "anchor": "comment-ca-marche",
+          "start": 875,
+          "end": 1577
+        },
+        {
+          "anchor": "la-memoire-graphique",
+          "start": 1601,
+          "end": 2026
+        },
+        {
+          "anchor": "les-nodes",
+          "start": 2039,
+          "end": 4149
+        },
+        {
+          "anchor": "reglages",
+          "start": 4161,
+          "end": 4403
+        }
+      ],
       "languages": [],
       "code": "",
       "assets": [],
@@ -3495,6 +5064,43 @@
         }
       ],
       "anchors": [],
+      "searchSections": [
+        {
+          "anchor": "mondes-d-exemple",
+          "start": 19,
+          "end": 2316
+        },
+        {
+          "anchor": "valdrenn-fantasy-epique",
+          "start": 2345,
+          "end": 2977
+        },
+        {
+          "anchor": "station-meridienne-science-fiction",
+          "start": 3017,
+          "end": 3390
+        },
+        {
+          "anchor": "neo-marseille-2089-cyberpunk",
+          "start": 3425,
+          "end": 3782
+        },
+        {
+          "anchor": "saint-aubin-des-brumes-1887-horreur-gothique",
+          "start": 3833,
+          "end": 4167
+        },
+        {
+          "anchor": "les-terres-cendrees-post-apocalyptique",
+          "start": 4211,
+          "end": 4562
+        },
+        {
+          "anchor": "l-auberge-du-carrefour-fantasy-douce",
+          "start": 4604,
+          "end": 4994
+        }
+      ],
       "languages": [],
       "code": "",
       "assets": [],
@@ -3509,6 +5115,8 @@
       "section": "Guide",
       "order": 10,
       "parent": "overview",
+      "previous": "installation#start",
+      "next": "troubleshooting",
       "sourceRevision": "4c877141aece0611",
       "locale": "fr",
       "html": "<h2 id=\"cytools-personarp-0-1-3\">CyTools PersonaRP<a class=\"heading-anchor\" href=\"#/fr/guide-lisez-moi/cytools-personarp-0-1-3\" aria-label=\"Lien vers CyTools PersonaRP\">#</a></h2><p>Lancer <strong>CyTools_PersonaRP.exe</strong>. La fenêtre s&#39;ouvre directement : pas de terminal, pas de JSON à écrire.</p>\n<p><strong>Aucun modèle n&#39;est fourni avec l&#39;outil.</strong> Les moteurs et les modèles se téléchargent depuis l&#39;interface, chacun avec sa licence à accepter : voir <em>Premier lancement</em> ci-dessous. PersonaRP garde ses propres copies et ne dépend d&#39;aucun autre outil.</p>\n<h2 id=\"installer-la-version-binaire-windows-x64\">Installer la version binaire (Windows x64)<a class=\"heading-anchor\" href=\"#/fr/guide-lisez-moi/installer-la-version-binaire-windows-x64\" aria-label=\"Lien vers Installer la version binaire (Windows x64)\">#</a></h2><p>Chaque release du dépôt (<a href=\"https://github.com/MrMybal/CyTools_PersonaRP/releases\" target=\"_blank\" rel=\"noopener noreferrer\">https://github.com/MrMybal/CyTools_PersonaRP/releases</a>) contient <code>CyTools_PersonaRP-&lt;version&gt;-windows-x64.zip</code> : le lanceur, l&#39;application et un Python 3.11 privé avec tout ce dont elle a besoin. Extraire le zip dans un dossier où vous pouvez écrire, puis double-cliquer sur <code>CyTools_PersonaRP.exe</code> : ni Python, ni git, ni compilateur ne sont nécessaires. Une fois le moteur de parole installé, ne déplacez plus le dossier : ce moteur est un environnement Python lié à son emplacement. <code>SHA256SUMS.txt</code> donne les empreintes des fichiers de la release ; <code>cytools-app.zip</code> est l&#39;application seule, utilisée par l&#39;onglet <strong>Mises à jour</strong>.</p>\n<h2 id=\"premier-lancement\">Premier lancement<a class=\"heading-anchor\" href=\"#/fr/guide-lisez-moi/premier-lancement\" aria-label=\"Lien vers Premier lancement\">#</a></h2><ol>\n<li>Onglet <strong>Modèles</strong> : installer le moteur de conversation (<strong>CUDA</strong> pour une carte NVIDIA, sinon <strong>CPU</strong>), puis au moins un modèle de conversation. Les fiches d&#39;exemple sont réglées sur <em>Nymphaea RP 4B</em> ; tout autre modèle installé se choisit sur la fiche, onglet Modèle.</li>\n<li>Onglet <strong>Voix</strong> : installer le moteur de parole (environ 8 Go), puis les modèles de parole utiles — <strong>1.7B Base</strong> pour les voix stables, <strong>1.7B VoiceDesign</strong> pour inventer une voix, <strong>1.7B CustomVoice</strong> pour les voix prédéfinies, <strong>Whisper</strong> pour transcrire les prises.</li>\n<li>Facultatif, onglet <strong>Modèles</strong> : un modèle de <strong>vision</strong> (Qwen2.5-VL 7B) pour lire les photos de personnage.</li>\n</ol>\n<p>Chaque téléchargement s&#39;annule et se reprend, et n&#39;est déclaré installé qu&#39;une fois son SHA-256 vérifié.</p>\n<h2 id=\"ce-que-fait-l-outil\">Ce que fait l&#39;outil<a class=\"heading-anchor\" href=\"#/fr/guide-lisez-moi/ce-que-fait-l-outil\" aria-label=\"Lien vers Ce que fait l&#39;outil\">#</a></h2><p>Créer des personnages <strong>persistants</strong>, les faire vivre dans un <strong>monde partagé</strong>, jouer des scènes avec eux, et récupérer pour chaque réplique une <strong>description exploitable</strong> de ce qu&#39;une caméra verrait.</p>\n<ul>\n<li><strong>Personnages</strong> — une fiche complète : identité, apparence, personnalité, façon de parler, passé, état du moment, mémoire, relations, voix, direction visuelle et réglages du modèle. Chaque enregistrement crée une révision ; l&#39;ancienne est conservée et restaurable.</li>\n<li><strong>Mondes</strong> — le lore partagé : lieux, factions, lois, chronologie, glossaire, ce qui doit rester vrai et ce qui n&#39;arrive jamais. Plusieurs personnages peuvent partager un monde ; chacun sait alors qui d&#39;autre y vit.</li>\n<li><strong>Relations</strong> — qui est qui l&#39;un pour l&#39;autre, avec un sentiment, une confiance, une histoire commune, une tension et ce qu&#39;on lui cache. Le lien inverse peut être écrit automatiquement sur l&#39;autre fiche.</li>\n<li><strong>Scènes</strong> — une conversation sauvegardée par personnage, reprise plus tard telle quelle.</li>\n<li><strong>Mémoire</strong> — explicite. Rien n&#39;est extrait d&#39;une conversation sans que vous l&#39;ajoutiez.</li>\n<li><strong>Assistant</strong> — pour faire écrire une fiche, un monde, ou une seule section. La proposition est relue et modifiable ; elle n&#39;est appliquée que si vous le demandez.</li>\n<li><strong>Voix stable</strong> — une prise de 12 à 24 secondes capturée une fois, puis clonée pour toutes les répliques suivantes, avec des annotations de jeu écrites par le personnage lui-même.</li>\n<li><strong>Import / export</strong> — un personnage s&#39;exporte avec son monde et sa fiche de voix — et, si vous cochez <em>Inclure leurs scènes</em>, les scènes jouées avec lui (les répliques, pas les prises) —, en un seul fichier transportable.</li>\n</ul>\n<h2 id=\"mondes-d-exemple\">Mondes d&#39;exemple<a class=\"heading-anchor\" href=\"#/fr/guide-lisez-moi/mondes-d-exemple\" aria-label=\"Lien vers Mondes d&#39;exemple\">#</a></h2><p>Six mondes prêts à jouer sont fournis, chacun avec trois ou quatre personnages complets, leurs relations et un secret à découvrir : une <strong>fantasy épique</strong> dans l&#39;esprit des grandes sagas (entièrement originale), une <strong>science-fiction</strong> de station spatiale, un <strong>cyberpunk</strong> marseillais, une <strong>horreur gothique</strong> normande, un <strong>post-apocalyptique</strong> de caravanes et une <strong>fantasy douce</strong> dans l&#39;esprit des Archives Flottantes.</p>\n<p>Onglet <strong>Bibliothèque › Exemples</strong>, bouton <strong>Importer ce monde</strong>. L&#39;import est une copie : l&#39;exemple ne change jamais et un personnage existant n&#39;est jamais écrasé. Les fichiers sont dans <code>app/examples</code>, avec leur présentation dans <code>app/examples/LISEZ-MOI.md</code>. Chaque personnage arrive avec sa <strong>voix stable</strong> : on peut jouer et entendre une scène dès l&#39;import.</p>\n<h2 id=\"les-descriptions-d-image-de-video-et-de-mouvement\">Les descriptions d&#39;image, de vidéo et de mouvement<a class=\"heading-anchor\" href=\"#/fr/guide-lisez-moi/les-descriptions-d-image-de-video-et-de-mouvement\" aria-label=\"Lien vers Les descriptions d&#39;image, de vidéo et de mouvement\">#</a></h2><p>Dans la fiche, onglet <strong>Direction visuelle</strong>, activer « Décrire le plan à chaque réponse ». À chaque réplique, l&#39;outil produit en plus du dialogue un objet JSON structuré : allure, pose, expression, action, <strong>suite de mouvements horodatés</strong>, cadrage, décor, lumière, plus un prompt image et un prompt vidéo déjà rédigés.</p>\n<p>Ce bloc apparaît dans la conversation, replié sous la réplique, et il est copiable. <strong>Il n&#39;est jamais lu à voix haute</strong> : c&#39;est de la donnée, pas du dialogue. L&#39;outil décrit, il ne fabrique ni image ni vidéo — le prompt est fait pour être porté vers un outil de rendu.</p>\n<p>Par défaut la description est produite par une <strong>seconde passe contrainte</strong> : le modèle de jeu écrit la réplique, puis une passe séparée décrit le plan avec une grammaire qui garantit un JSON valide. C&#39;est pour cette raison que la description ne déborde jamais dans le dialogue. Un petit modèle de roleplay remplit la structure mais reste pauvre ; on peut choisir un modèle plus gros pour la description seule, sans changer celui qui joue.</p>\n<p>Les « cibles supplémentaires » permettent de demander en plus une forme attendue par un outil précis : donner son nom, et le descripteur remplit une entrée à part pour lui.</p>\n<h2 id=\"les-photos-de-personnage\">Les photos de personnage<a class=\"heading-anchor\" href=\"#/fr/guide-lisez-moi/les-photos-de-personnage\" aria-label=\"Lien vers Les photos de personnage\">#</a></h2><p>Dans la fiche, onglet <strong>Apparence</strong>, vous pouvez attacher des photographies : un portrait, un plan en pied, une tenue, un détail, une expression, un décor. Elles sont <strong>copiées à côté du personnage</strong>, elles partent avec un export, et l&#39;outil signale si l&#39;une d&#39;elles a été déplacée ou modifiée depuis son ajout. Le modèle de jeu ne les voit jamais : il ne lit que du texte.</p>\n<h3 id=\"extraire-la-description-visuelle\">Extraire la description visuelle<a class=\"heading-anchor\" href=\"#/fr/guide-lisez-moi/extraire-la-description-visuelle\" aria-label=\"Lien vers Extraire la description visuelle\">#</a></h3><p>Bouton <strong>Décrire le personnage à partir de cette photo</strong>. Un modèle de vision lit l&#39;image en <strong>deux temps</strong>. Il <strong>regarde</strong> d&#39;abord : il décrit la personne en prose détaillée (visage, peau, cheveux, yeux, expression, chaque vêtement avec sa couleur, sa matière et ses motifs, bijoux, sacs, marques), là où ces modèles sont le plus précis. Puis il <strong>rédige</strong> la branche Apparence à partir de ce qu&#39;il a vu : résumé, carrure, visage, cheveux, yeux, peau, tenue, marques, accessoires, âge apparent — des phrases, pas des mots isolés — et surtout les <strong>tags visuels</strong>. Un champ que la photo ne montre pas (la carrure sur un portrait) reste vide plutôt qu&#39;inventé ; ce qui glisse d&#39;une autre langue ou d&#39;un autre alphabet est retiré.</p>\n<p>Ces tags sont le point important. Ce sont six à douze groupes de mots, du genre « cheveux noirs relevés », « kimono bleu nuit à étoiles brodées », « sac de cuir brun », qui sont ensuite <strong>repris mot pour mot dans chaque prompt d&#39;image</strong> du personnage. C&#39;est ce qui fait qu&#39;il reste reconnaissable d&#39;un plan à l&#39;autre. La grammaire de décodage interdit les tags trop courts : « femme », « bleue » ou « yeux bleus » n&#39;identifient personne.</p>\n<p>Le résultat est une <strong>proposition</strong>, pas une écriture directe : vous la relisez dans l&#39;onglet Assistant et vous l&#39;appliquez si elle vous convient. Elle ne remplace que la branche Apparence ; la mémoire, le passé et les relations ne sont pas touchés. Le modèle a pour consigne de ne décrire que ce qui est visible, et de ne jamais inventer un nom ou une histoire à partir d&#39;une image.</p>\n<p>Le modèle de vision (Qwen2.5-VL 7B, 6 Go) s&#39;installe depuis l&#39;onglet <strong>Modèles</strong>, comme les autres, avec acceptation de licence. Compter une vingtaine de secondes par photo sur GPU (les deux temps compris).</p>\n<h2 id=\"la-voix\">La voix<a class=\"heading-anchor\" href=\"#/fr/guide-lisez-moi/la-voix\" aria-label=\"Lien vers La voix\">#</a></h2><p>La voix compte autant que le texte : c&#39;est elle qui rend un dialogue jouable. Onglet <strong>Voix</strong>.</p>\n<h3 id=\"creer-une-voix-stable\">Créer une voix stable<a class=\"heading-anchor\" href=\"#/fr/guide-lisez-moi/creer-une-voix-stable\" aria-label=\"Lien vers Créer une voix stable\">#</a></h3><p>C&#39;est le cœur du dispositif, en trois gestes.</p>\n<ol>\n<li><strong>Capturer une prise</strong> de 12 à 24 secondes. Soit vous <strong>décrivez</strong> la voix en une phrase (« femme, fin de vingtaine, grave et posée, débit lent, chaleur contenue ») et elle est inventée ; soit vous choisissez une <strong>voix prédéfinie</strong> ; soit vous fournissez votre <strong>propre enregistrement</strong> — un fichier, ou <strong>Enregistrer au micro</strong> dans <em>Utiliser votre propre enregistrement</em> (choix du micro, niveau affiché, arrêt automatique à 30 s ; le WAV est rangé dans <code>data/inputs</code>). La prise est transcrite automatiquement, parce qu&#39;un clonage a besoin des mots réellement prononcés, pas de ceux que vous vouliez.</li>\n<li><strong>Écouter.</strong> La durée est affichée et l&#39;outil dit si elle est dans la bonne fenêtre.</li>\n<li><strong>Garder.</strong> La prise devient une voix stable : verrouillée, empreinte enregistrée, rattachée au personnage. <strong>Toutes ses répliques suivantes sont clonées depuis cette prise</strong>, donc la voix ne dérive plus d&#39;une réplique à l&#39;autre ni d&#39;une session à l&#39;autre.</li>\n</ol>\n<p>La prise est conservée à côté de la bibliothèque, pas dans le dossier temporaire du job : vous pouvez la reprendre demain. <strong>Vérifier</strong> signale si l&#39;enregistrement de référence a été déplacé ou modifié, plutôt que de produire une voix qui ne ressemble plus à rien.</p>\n<h3 id=\"le-jeu-vocal\">Le jeu vocal<a class=\"heading-anchor\" href=\"#/fr/guide-lisez-moi/le-jeu-vocal\" aria-label=\"Lien vers Le jeu vocal\">#</a></h3><p>Le personnage peut écrire ses propres indications dans ses répliques : <code>[ton: sourd]</code>, <code>[pause: 400ms]</code>, <code>[émotion: soulagement]</code>, <code>[rythme: lent]</code>, <code>[murmure]</code>, <code>[emphase: jamais]</code> — en français comme en anglais. Un ton reste actif jusqu&#39;à ce qu&#39;il soit changé ou remis à <code>normal</code> ; une emphase ne vaut que pour son passage. Les pauses deviennent de vrais silences à la bonne durée. <strong>Rien de tout cela n&#39;est prononcé.</strong></p>\n<p>Ne sont pas lus non plus : les didascalies entre astérisques (réglable) et la description de scène, jamais.</p>\n<p>Par défaut, la façon de dire est dérivée de la fiche — personnalité, style de parole, registre, humeur du moment — et de la réplique à laquelle le personnage répond. La mémoire et le lore ne sont pas injectés dans la consigne vocale : ce ne sont pas des éléments de jeu.</p>\n<p>Une limite à connaître : <strong>une voix clonée ne lit aucune consigne écrite</strong>. Le modèle de clonage de Qwen3-TTS reproduit sa prise et n&#39;a pas d&#39;entrée pour une direction ; les indications <code>[ton: …]</code>, <code>[émotion: …]</code> et la direction permanente ne guident donc que les voix inventées et les voix prédéfinies. Les <strong>pauses</strong>, elles, s&#39;appliquent à toutes les voix.</p>\n<p><strong>Vitesse et hauteur</strong> (fiche, onglet Voix) se règlent pour chaque personnage : ×0,5 à ×2 et ±12 demi-tons. Elles sont appliquées après le modèle, par traitement du signal (la vitesse ne change pas la hauteur), à chaque réplique dite — scènes, traductions, lots — et jamais à la prise dont une voix stable est tirée, pour que le clonage reste fidèle. Quelques demi-tons changent la hauteur d&#39;une voix ; une octave en fait une autre voix.</p>\n<p><strong>Chaque réplique garde toutes ses prises.</strong> Redire une réplique ajoute une prise au lieu de remplacer la précédente : <em>Prise 2 sur 3</em>, les flèches pour passer de l&#39;une à l&#39;autre (la réplique joue celle que vous choisissez), et <em>Mettre cette prise à la corbeille</em> pour l&#39;écarter — elle part dans <code>audio/&lt;scène&gt;/.trash</code>, rien n&#39;est supprimé.</p>\n<h3 id=\"traduire-une-scene-et-l-entendre-dans-une-autre-langue\">Traduire une scène et l&#39;entendre dans une autre langue<a class=\"heading-anchor\" href=\"#/fr/guide-lisez-moi/traduire-une-scene-et-l-entendre-dans-une-autre-langue\" aria-label=\"Lien vers Traduire une scène et l&#39;entendre dans une autre langue\">#</a></h3><p>Une scène s&#39;écrit dans la langue du personnage. Ensuite, dans l&#39;onglet <strong>Scène</strong>, le bandeau <strong>Traduction et voix dans d&#39;autres langues</strong> :</p>\n<ol>\n<li>choisissez la <strong>langue</strong> et le <strong>modèle de traduction</strong> — n&#39;importe quel modèle installé, pas forcément celui qui joue le personnage ;</li>\n<li><strong>Traduire la scène</strong>. La traduction est rangée <strong>à côté</strong> de chaque réplique : l&#39;original n&#39;est jamais modifié, et une scène peut porter plusieurs langues. Les répliques déjà traduites ne sont pas renvoyées au modèle ; <strong>Tout retraduire</strong> force une nouvelle passe. Les indications de jeu (<code>[ton: …]</code>, <code>[pause: …]</code>) sont masquées avant la traduction et remises en place après : le modèle ne peut ni les traduire ni en inventer. S&#39;il en perd une, c&#39;est affiché sous la réplique. <strong>Chaque demande porte le contexte de la scène</strong>, que le modèle lit sans le traduire : le monde (genre, ton, cadre, et d&#39;abord les lieux, factions et termes du glossaire que les répliques mentionnent), la façon de parler du personnage, où en est la scène (lieu, moment, humeur) et les répliques qui précèdent, dans leurs mots d&#39;origine — même quand on ne traduit qu&#39;une réplique. Une <strong>précision pour le traducteur</strong> s&#39;ajoute dans le bandeau. Un mot ambigu prend ainsi le sens qu&#39;il a ici : isolée, « Le col est fermé » est devenue « the gate » ; dans sa scène, « the pass ».</li>\n</ol>\n<p><strong>Les termes du monde gardent la même traduction partout.</strong> La première fois qu&#39;une scène mentionne le monde, un lieu, une faction ou un terme du glossaire, il est traduit une seule fois et rangé dans le monde, avec sa langue ; toutes les traductions suivantes, dans toutes les scènes, doivent l&#39;employer tel quel (« Roi-Cendre » reste « the Ash-King »). Une réplique qui l&#39;oublie est redemandée une fois ; ce qui manque encore est signalé sous la réplique. Un mot ordinaire qui s&#39;écrit comme un terme (« nommer » les morts, quand le glossaire a « Nommer ») reste un mot ordinaire ; un terme est reconnu même quand le français contracte son article (« aux Archives Flottantes », « du Pont des Brumes »). Le lexique se lit et se corrige dans l&#39;onglet <strong>Mondes › Traduction des termes</strong> : ce que vous écrivez là n&#39;est jamais remplacé, et il voyage avec le monde dans les exports.\n3. <strong>Dire en anglais</strong> (ou la langue choisie) sur chaque réplique. La prise est gardée avec la scène (<code>data/sessions/&lt;personnage&gt;/audio/</code>) et se réécoute sans être refaite.</p>\n<p><strong>La voix de chaque langue se configure sur la fiche</strong>, onglet Personnages › Voix › <em>Autres langues</em>. Pour chaque langue, vous choisissez :</p>\n<ul>\n<li><strong>La même voix, en gardant l&#39;accent</strong> — le personnage parle anglais avec sa voix et son accent français. C&#39;est ce qui se passe pour une langue que vous n&#39;avez pas configurée.</li>\n<li><strong>La même voix, prononciation native</strong> — seul le timbre est repris de la prise ; les mots sont prononcés comme le modèle prononce cette langue.</li>\n<li><strong>Une autre voix stable</strong> — une vraie voix anglaise pour l&#39;anglais. Capturez-la dans l&#39;onglet Voix avec <strong>Langue de la prise : Anglais</strong>, décrivez un locuteur natif, puis <strong>La garder comme : sa voix en anglais seulement</strong>. La voix principale du personnage n&#39;est pas touchée. Un enregistrement importé peut aussi servir.</li>\n<li><strong>Une voix inventée</strong> ou <strong>une voix prédéfinie</strong>, avec une direction propre à la langue.</li>\n</ul>\n<p>Chaque langue peut aussi avoir sa graine. Le banc d&#39;essai de l&#39;onglet Voix a un choix de <strong>langue parlée</strong> : vous entendez ce que la fiche produira sans jouer de scène, et la ligne sous le choix dit quelle voix sera utilisée.</p>\n<h3 id=\"faire-dire-toute-une-liste-de-repliques-les-taches-de-l-onglet-lots\">Faire dire toute une liste de répliques : les tâches de l&#39;onglet Lots<a class=\"heading-anchor\" href=\"#/fr/guide-lisez-moi/faire-dire-toute-une-liste-de-repliques-les-taches-de-l-onglet-lots\" aria-label=\"Lien vers Faire dire toute une liste de répliques : les tâches de l&#39;onglet Lots\">#</a></h3><p>L&#39;onglet <strong>Lots</strong> lance des <strong>tâches</strong>. Une tâche fait dire d&#39;un seul coup une liste de répliques — qui dit quoi — et range tout dans son propre dossier. Les répliques ne passent pas une par une : elles sont générées <strong>plusieurs à la fois dans une seule copie du modèle de voix</strong>, autant que la mémoire graphique libre en contient. Une grosse carte louée à l&#39;heure est donc exploitée à fond au lieu d&#39;attendre réplique après réplique.</p>\n<p><strong>Une tâche peut apporter ses propres personnages.</strong> Section <em>Personnages de la tâche</em> : ajoutez un ou plusieurs paquets exportés par PersonaRP (Bibliothèque › Export et import, case <em>Inclure les enregistrements de référence</em>). Un paquet contient le personnage complet : la fiche, son monde et <strong>toutes ses voix stables, y compris celles des autres langues</strong>. Ils sont copiés dans le dossier de la tâche, <strong>jamais dans votre bibliothèque</strong>, et ils sont cherchés avant elle. Décochez <em>Chercher aussi dans ma bibliothèque</em> pour qu&#39;une tâche ne parle qu&#39;avec ce qu&#39;elle apporte — c&#39;est le cas d&#39;une machine louée qui n&#39;a rien d&#39;autre. Une voix dont l&#39;enregistrement ne correspond plus à son empreinte est écartée et signalée, jamais utilisée comme si c&#39;était la même.</p>\n<p>La liste se donne de trois façons :</p>\n<ul>\n<li><strong>un script</strong>, une ligne par réplique : <code>Maëlis: Le col est fermé.</code>, ou <code>COL-01 | Maëlis: Le col est fermé.</code> pour donner son <strong>ID</strong> à la réplique. Une ligne sans nom continue la réplique précédente, une ligne qui commence par <code>#</code> est un commentaire, et les indications de jeu (<code>[ton: …]</code>, <code>[pause: 400ms]</code>) sont gardées ;</li>\n<li><strong>un CSV</strong> (séparateur <code>;</code>, <code>,</code> ou tabulation) avec une ligne d&#39;en-tête : <code>personnage</code>, <code>texte</code>, et au choix <code>id</code>, <code>voix</code>, <code>langue</code>, <code>fichier</code>. Sans en-tête : personnage, texte, langue, fichier ;</li>\n<li><strong>un JSON</strong> : une liste d&#39;objets avec les mêmes champs, ou <code>{&quot;lignes&quot;: [...]}</code>.</li>\n</ul>\n<p><strong>Chaque réplique a un ID</strong> : le sien, ou son numéro (<code>0007</code>) si la liste n&#39;en donne pas. Sa prise porte ce nom (<code>COL-01.wav</code>) et l&#39;ID est dans les résultats. Deux répliques ne peuvent pas avoir le même ID : la seconde est signalée au lieu d&#39;écraser la première.</p>\n<p>Un personnage est retrouvé par son identifiant, son nom, un alias, ou un morceau de nom que lui seul porte (« Vasric » trouve « Sire Vasric d&#39;Aubrecourt »). Si deux personnages correspondent, la réplique est signalée au lieu d&#39;être donnée au hasard à l&#39;un d&#39;eux. La colonne <code>voix</code> désigne une voix stable, à la place d&#39;un personnage ou en plus de lui. Une réplique sans langue prend celle de la tâche ; une tâche sans langue fait parler chaque personnage dans la sienne. Dans une autre langue, c&#39;est la configuration de voix par langue de la fiche qui décide : sa vraie voix anglaise pour l&#39;anglais si elle en a une, sinon sa voix avec son accent.</p>\n<p>Dans l&#39;onglet :</p>\n<ol>\n<li>choisissez le fichier (<strong>Parcourir</strong>) ou tapez le script, puis la langue, la carte et la taille des lots — <strong>Adapter à la mémoire graphique libre</strong> est coché par défaut ;</li>\n<li>ajoutez si besoin les <strong>personnages de la tâche</strong> ;</li>\n<li><strong>Vérifier la tâche</strong> : un tableau dit, pour chaque réplique, son ID, quel personnage parle et d&#39;où il vient (tâche ou bibliothèque), avec quelle voix et dans quelle langue, ou pourquoi elle ne peut pas être dite. Rien n&#39;est généré et la carte graphique n&#39;est pas utilisée : vérifiez avant de payer ;</li>\n<li><strong>Lancer la tâche</strong>. Si une tâche tourne déjà, le bouton devient <strong>Mettre la tâche en file</strong> : les tâches passent l&#39;une après l&#39;autre, et la liste dit combien attendent. Une réplique impossible (personnage inconnu, voix absente) est notée et le reste continue.</li>\n</ol>\n<p>Chaque tâche a son dossier dans <code>data/batches/&lt;nom&gt;-&lt;date&gt;/</code> :</p>\n<p>personnages/          les personnages que la tâche a apportés : fiches/, mondes/, voix-stables/ (chaque voix avec son enregistrement), import.json source.txt|csv|json   la liste telle que vous l&#39;avez donnée, intacte lot.json              la tâche telle qu&#39;elle a été comprise : chaque réplique, son ID, qui la dit voix/                 un WAV par réplique, nommé d&#39;après son ID (COL-01.wav, 0007-….wav) resultats.json        ce qui est arrivé à chaque réplique : ID, texte, fichier, durée, voix et langue utilisées, ou l&#39;erreur resultats.csv         la même chose, pour un tableur</p>\n<p>Les résultats sont écrits au fur et à mesure. Une tâche interrompue se <strong>reprend</strong> (liste des tâches, <strong>Reprendre</strong>) sans refaire les répliques déjà écrites, avec les personnages qu&#39;elle avait apportés : sur une machine payée à l&#39;heure, rien n&#39;est payé deux fois. <strong>Vérifier ce qui reste</strong> montre ce que la reprise va faire.</p>\n<p>La taille automatique est <strong>mesurée, pas devinée</strong> : un premier lot de 4 répliques — les plus longues, donc les plus chères — mesure ce que coûte vraiment une réplique sur cette carte, et les lots suivants sont dimensionnés d&#39;après la mémoire qui reste (32 au plus). Le worker se limite à la mémoire graphique libre au départ : sous Windows, une carte pleine ne renvoie pas d&#39;erreur mais déborde en silence dans la RAM, ce qui rend tout très lent ; avec cette limite, un lot trop gros devient une erreur, il est coupé en deux et relancé. Les répliques de longueur voisine sont groupées ensemble pour limiter le gaspillage.</p>\n<p>Mesuré sur une RTX 3090 (24 Go), 16 répliques clonées, environ 64 s d&#39;audio : une par une 76,5 s, par 4 26,4 s, par 8 16,0 s, en automatique 15,8 s — <strong>4,8 fois plus vite</strong>. Une réplique clonée coûte environ 1,3 Go pendant sa génération. Pour mesurer une autre carte :</p>\n<p>Une IA branchée en MCP envoie sa liste directement, sans fichier : opération <code>speak_batch</code> avec <code>text</code> (script, CSV ou JSON) ou <code>items</code>, et <code>dry_run</code> pour vérifier d&#39;abord ; plusieurs tâches envoyées à la suite attendent leur tour. Tout ce qui se lit sur le disque — une liste en fichier ou des paquets de personnages — passe par <code>speak_batch_file</code> (<code>file</code>, <code>personas</code>, <code>use_library</code>), réservé comme l&#39;import aux clients qui ont la permission <code>filesystemExternal</code>.</p>\n<h3 id=\"personarp-dans-comfyui\">PersonaRP dans ComfyUI<a class=\"heading-anchor\" href=\"#/fr/guide-lisez-moi/personarp-dans-comfyui\" aria-label=\"Lien vers PersonaRP dans ComfyUI\">#</a></h3><p>L&#39;onglet <strong>Bibliothèque › ComfyUI</strong> installe une bibliothèque de <strong>nodes ComfyUI</strong> qui utilisent l&#39;outil : <strong>Installer ici</strong> à côté de votre ComfyUI (les installations de Comfy Desktop sont trouvées toutes seules), ou <strong>Installer dans ce dossier</strong> pour un autre, puis redémarrez ComfyUI. Ils sont dans la catégorie <strong>CyTools/PersonaRP</strong> :</p>\n<ul>\n<li><strong>Personnage</strong> — l&#39;apparence et les étiquettes visuelles, prêtes pour un prompt d&#39;image ;</li>\n<li><strong>Dialogue</strong> — la réponse du personnage, avec les prompts image, vidéo et négatif de la scène, la directive en JSON, l&#39;audio si le personnage parle, et la session pour continuer ;</li>\n<li><strong>Voix</strong> — un texte dit avec la voix du personnage, dans sa langue ou une autre (la configuration de voix par langue s&#39;applique), en sortie AUDIO de ComfyUI ;</li>\n<li><strong>Prompts de scène</strong>, <strong>Traduire</strong>, <strong>Lire une photo</strong>, <strong>Tâche de voix</strong> ;</li>\n<li><strong>Opération PersonaRP (avancé)</strong> — n&#39;importe quelle opération de l&#39;outil, paramètres en JSON.</li>\n</ul>\n<p>Les nodes n&#39;importent jamais l&#39;outil : ComfyUI garde son Python, PersonaRP le sien. Ils passent par l&#39;API locale de PersonaRP (sur <code>127.0.0.1</code> seulement, avec un jeton rangé dans <code>data/settings</code>, jamais dans un workflow). Ouvrir ComfyUI ne démarre rien ; le premier node exécuté démarre PersonaRP, et fermer ComfyUI l&#39;arrête. La barre de progression de ComfyUI suit le travail, et <strong>Stop</strong> l&#39;annule. Les nodes qui utilisent le GPU déchargent d&#39;abord les modèles de ComfyUI et rendent ensuite la mémoire de PersonaRP (deux réglages, activés par défaut). Mode d&#39;emploi détaillé : <code>app/comfyui/cytools_personarp/LISEZ-MOI.md</code>.</p>\n<h3 id=\"les-taches-sur-google-colab\">Les tâches sur Google Colab<a class=\"heading-anchor\" href=\"#/fr/guide-lisez-moi/les-taches-sur-google-colab\" aria-label=\"Lien vers Les tâches sur Google Colab\">#</a></h3><p>Pour faire tourner des tâches sur un GPU loué, un <strong>projet Colab à part</strong> se fabrique avec <code>runtime/python/Scripts/python.exe app/build_colab.py</code> : il arrive dans <code>..\\CyTools_PersonaRP_Colab</code>, prêt à copier sur Google Drive, avec son notebook. Il ne contient <strong>aucun modèle</strong> : sur Colab, l&#39;outil les télécharge lui-même en ligne de commande, ils sont recopiés et vérifiés sur Drive, et l&#39;outil les relit ensuite depuis Drive. Les résultats sont écrits sur Drive au fur et à mesure, et une tâche coupée reprend où elle en était. Tout est expliqué dans le <code>LISEZ-MOI.md</code> de ce projet.</p>\n<p>L&#39;outil sait lire ses modèles et écrire ses tâches ailleurs que dans <code>data/</code> : variables d&#39;environnement <code>PERSONARP_MODELS_DIR</code> et <code>PERSONARP_BATCHES_DIR</code> (chemins absolus). Les tâches ont aussi un réglage de <strong>précision</strong> : <code>auto</code> prend bfloat16 sur les cartes qui le calculent (RTX 30/40, A100, L4) et float16 sur les plus anciennes (T4).</p>\n<h3 id=\"moteur-et-modeles\">Moteur et modèles<a class=\"heading-anchor\" href=\"#/fr/guide-lisez-moi/moteur-et-modeles\" aria-label=\"Lien vers Moteur et modèles\">#</a></h3><p>Le moteur de parole est <strong>privé à cet outil</strong> (environ 8 Go) et s&#39;installe depuis l&#39;onglet Voix, comme les cinq variantes Qwen3-TTS et Whisper large-v3 turbo. Chaque capacité a ses propres poids : le clonage demande une variante <strong>Base</strong>, une voix prédéfinie demande <strong>CustomVoice</strong>, une voix inventée demande <strong>VoiceDesign</strong>. L&#39;outil choisit tout seul et vous prévient s&#39;il doit remplacer.</p>\n<p><strong>Dicter</strong> (sous le champ du message, onglet Scène) enregistre le micro jusqu&#39;à ce que vous l&#39;arrêtiez (2 minutes au plus), puis Whisper le transcrit : les mots sont ajoutés au message, que vous relisez avant de l&#39;envoyer. Le micro utilisé est celui choisi dans l&#39;onglet Voix (par défaut, celui du système). Depuis la CLI ou MCP, <code>transcribe</code> prend un fichier WAV : aucune opération n&#39;ouvre le micro, qui n&#39;est enregistré que par un bouton de la fenêtre.</p>\n<h2 id=\"langue-de-l-interface\">Langue de l&#39;interface<a class=\"heading-anchor\" href=\"#/fr/guide-lisez-moi/langue-de-l-interface\" aria-label=\"Lien vers Langue de l&#39;interface\">#</a></h2><p>L&#39;interface est en anglais par défaut et entièrement en français si vous le choisissez dans <strong>Options</strong>. Les messages renvoyés par une opération — une erreur, une note sur la voix utilisée, l&#39;état d&#39;une mise à jour — sont écrits une fois en anglais, parce que la CLI et MCP les partagent ; la fenêtre les affiche traduits, valeurs comprises (« Cette réplique n&#39;a pas encore de traduction en allemand »). Le code de l&#39;erreur reste affiché entre crochets, pour une recherche ou un signalement.</p>\n<h2 id=\"modeles\">Modèles<a class=\"heading-anchor\" href=\"#/fr/guide-lisez-moi/modeles\" aria-label=\"Lien vers Modèles\">#</a></h2><p>Onglet <strong>Modèles</strong> : état d&#39;installation, taille, octets déjà présents, licence, source et révision épinglée pour chaque modèle. La licence s&#39;accepte personnellement avant tout téléchargement. Un téléchargement s&#39;annule et se reprend ; rien n&#39;est déclaré installé tant que son SHA-256 ne correspond pas. Les poids vivent dans <code>data/models/llm</code>.</p>\n<p>Treize modèles sont au catalogue, dont deux de vision ; aucun n&#39;est fourni avec l&#39;outil. Le choix du modèle, CPU ou GPU NVIDIA, se fait sur la fiche du personnage, onglet <strong>Modèle</strong>. Les modèles de parole ont leur propre liste dans l&#39;onglet <strong>Voix</strong>.</p>\n<h2 id=\"mises-a-jour\">Mises à jour<a class=\"heading-anchor\" href=\"#/fr/guide-lisez-moi/mises-a-jour\" aria-label=\"Lien vers Mises à jour\">#</a></h2><p>Le dépôt de l&#39;outil est <strong><a href=\"https://github.com/MrMybal/CyTools_PersonaRP\" target=\"_blank\" rel=\"noopener noreferrer\">https://github.com/MrMybal/CyTools_PersonaRP</a></strong>. Il est inscrit dans <code>app/release.json</code>, qui voyage avec l&#39;application : l&#39;onglet <strong>Mises à jour</strong> et l&#39;opération <code>update</code> l&#39;utilisent d&#39;office (on peut en indiquer un autre dans l&#39;onglet). L&#39;application, le moteur et les poids sont trois flux distincts ; <code>data/</code> n&#39;est jamais remplacé, une mise à jour est vérifiée avant d&#39;être activée au lancement suivant, et la version précédente est gardée pour revenir en arrière.</p>\n<p>Pour qu&#39;une mise à jour soit visible, le dépôt doit être <strong>public</strong> (l&#39;outil lit GitHub sans identifiant) et porter une <strong>release</strong> dont l&#39;étiquette est la version de l&#39;outil (<code>v0.2.0</code> pour la version <code>0.2.0</code>), avec un fichier <code>cytools-app.zip</code> contenant le dossier <code>app/</code>. Tant que le dépôt est privé ou sans release, l&#39;onglet le dit en clair.</p>\n<h2 id=\"ou-sont-les-choses\">Où sont les choses<a class=\"heading-anchor\" href=\"#/fr/guide-lisez-moi/ou-sont-les-choses\" aria-label=\"Lien vers Où sont les choses\">#</a></h2><p>Rien n&#39;est jamais supprimé par l&#39;outil : « Mettre à la corbeille » déplace vers un sous-dossier <code>.trash</code> que vous pouvez rouvrir.</p>\n",
@@ -3616,6 +5224,108 @@
         }
       ],
       "anchors": [],
+      "searchSections": [
+        {
+          "anchor": "cytools-personarp-0-1-3",
+          "start": 20,
+          "end": 365
+        },
+        {
+          "anchor": "installer-la-version-binaire-windows-x64",
+          "start": 411,
+          "end": 1061
+        },
+        {
+          "anchor": "premier-lancement",
+          "start": 1082,
+          "end": 1796
+        },
+        {
+          "anchor": "ce-que-fait-l-outil",
+          "start": 1819,
+          "end": 3410
+        },
+        {
+          "anchor": "mondes-d-exemple",
+          "start": 3430,
+          "end": 4180
+        },
+        {
+          "anchor": "les-descriptions-d-image-de-video-et-de-mouvement",
+          "start": 4234,
+          "end": 5422
+        },
+        {
+          "anchor": "les-photos-de-personnage",
+          "start": 5450,
+          "end": 5817
+        },
+        {
+          "anchor": "extraire-la-description-visuelle",
+          "start": 5853,
+          "end": 7583
+        },
+        {
+          "anchor": "la-voix",
+          "start": 7594,
+          "end": 7685
+        },
+        {
+          "anchor": "creer-une-voix-stable",
+          "start": 7710,
+          "end": 8927
+        },
+        {
+          "anchor": "le-jeu-vocal",
+          "start": 8943,
+          "end": 10847
+        },
+        {
+          "anchor": "traduire-une-scene-et-l-entendre-dans-une-autre-langue",
+          "start": 10905,
+          "end": 14299
+        },
+        {
+          "anchor": "faire-dire-toute-une-liste-de-repliques-les-taches-de-l-onglet-lots",
+          "start": 14372,
+          "end": 20073
+        },
+        {
+          "anchor": "personarp-dans-comfyui",
+          "start": 20099,
+          "end": 21603
+        },
+        {
+          "anchor": "les-taches-sur-google-colab",
+          "start": 21634,
+          "end": 22533
+        },
+        {
+          "anchor": "moteur-et-modeles",
+          "start": 22554,
+          "end": 23380
+        },
+        {
+          "anchor": "langue-de-l-interface",
+          "start": 23405,
+          "end": 23893
+        },
+        {
+          "anchor": "modeles",
+          "start": 23904,
+          "end": 24488
+        },
+        {
+          "anchor": "mises-a-jour",
+          "start": 24504,
+          "end": 25316
+        },
+        {
+          "anchor": "ou-sont-les-choses",
+          "start": 25338,
+          "end": 25465
+        }
+      ],
       "languages": [],
       "code": "",
       "assets": [],
@@ -3650,6 +5360,18 @@
         }
       ],
       "anchors": [],
+      "searchSections": [
+        {
+          "anchor": "workflow",
+          "start": 253,
+          "end": 714
+        },
+        {
+          "anchor": "requirements",
+          "start": 743,
+          "end": 1187
+        }
+      ],
       "languages": [],
       "code": "",
       "assets": [],
@@ -3668,15 +5390,22 @@
       "section": "Guide",
       "order": 5,
       "parent": "overview",
-      "sourceRevision": "c5a40c7dbc70d66b",
+      "previous": "overview#getting-started",
+      "next": "guide-lisez-moi#premier-lancement",
+      "sourceRevision": "a452d5cff700f494",
       "locale": "fr",
-      "html": "<h2 id=\"start\">Démarrer l’application<a class=\"heading-anchor\" href=\"#/fr/installation/start\" aria-label=\"Lien vers Démarrer l’application\">#</a></h2><p>Ouvrez <code>CyTools_PersonaRP.exe</code> sous Windows. Si l’environnement privé manque, suivez <a href=\"#/fr/guide-readme\">Fonctions et installation</a>. Les lanceurs et besoins des moteurs varient selon l’application ; un dossier de sources copié n’est pas nécessairement une installation portable.</p>\n<h2 id=\"models\">Moteurs et modèles<a class=\"heading-anchor\" href=\"#/fr/installation/models\" aria-label=\"Lien vers Moteurs et modèles\">#</a></h2><p>Les modèles de langage, la description d’images et la voix utilisent des composants compatibles distincts. Choisissez un modèle adapté à la mémoire du CPU ou du GPU sélectionné. Charger un modèle de langage ne rend pas automatiquement la génération vocale disponible.</p>\n<p>Lisez la licence et la source affichées pour chaque composant avant téléchargement. Si l’accès est restreint, ouvrez la page officielle du modèle, obtenez l’accès avec votre compte et connectez-vous localement. Ne collez pas vos identifiants dans les réglages de génération.</p>\n<h2 id=\"storage\">Stockage<a class=\"heading-anchor\" href=\"#/fr/installation/storage\" aria-label=\"Lien vers Stockage\">#</a></h2><p>Séparez les données et les poids des modèles des fichiers de l’application. Vérifiez le dossier d’installation et l’espace disque avant un téléchargement volumineux. Modifier le cache de téléchargement ne déplace pas les modèles existants.</p>\n<h2 id=\"shared-models\">Modèles partagés avec CyModelHub<a class=\"heading-anchor\" href=\"#/fr/installation/shared-models\" aria-label=\"Lien vers Modèles partagés avec CyModelHub\">#</a></h2><p>Installez <a href=\"https://github.com/MrMybal/CyModelHub\" target=\"_blank\" rel=\"noopener noreferrer\">CyModelHub</a> séparément pour partager\nles modèles sur cet ordinateur. Au démarrage, l’application enregistre les modèles\npersistants qu’elle détecte. Un modèle compatible et vérifié peut être utilisé à son\nemplacement actuel. Ouvrez <strong>Options → Modèles partagés</strong> pour consulter la dernière\nsynchronisation, voir les erreurs ou actualiser le catalogue. Les modèles existants\nrestent utilisables si le Hub est indisponible.</p>\n<p>Dans la CLI ou via MCP, utilisez <code>model_hub_sync_status</code> pour consulter le résultat,\n<code>model_hub_sync</code> pour actualiser et <code>model_hub_check</code> pour vérifier la disponibilité\net l’intégrité d’un modèle.</p>\n",
-      "text": "Démarrer l’application # Ouvrez CyTools_PersonaRP.exe sous Windows. Si l’environnement privé manque, suivez Fonctions et installation . Les lanceurs et besoins des moteurs varient selon l’application ; un dossier de sources copié n’est pas nécessairement une installation portable. Moteurs et modèles # Les modèles de langage, la description d’images et la voix utilisent des composants compatibles distincts. Choisissez un modèle adapté à la mémoire du CPU ou du GPU sélectionné. Charger un modèle de langage ne rend pas automatiquement la génération vocale disponible. Lisez la licence et la source affichées pour chaque composant avant téléchargement. Si l’accès est restreint, ouvrez la page officielle du modèle, obtenez l’accès avec votre compte et connectez-vous localement. Ne collez pas vos identifiants dans les réglages de génération. Stockage # Séparez les données et les poids des modèles des fichiers de l’application. Vérifiez le dossier d’installation et l’espace disque avant un téléchargement volumineux. Modifier le cache de téléchargement ne déplace pas les modèles existants. Modèles partagés avec CyModelHub # Installez CyModelHub séparément pour partager les modèles sur cet ordinateur. Au démarrage, l’application enregistre les modèles persistants qu’elle détecte. Un modèle compatible et vérifié peut être utilisé à son emplacement actuel. Ouvrez Options → Modèles partagés pour consulter la dernière synchronisation, voir les erreurs ou actualiser le catalogue. Les modèles existants restent utilisables si le Hub est indisponible. Dans la CLI ou via MCP, utilisez model_hub_sync_status pour consulter le résultat, model_hub_sync pour actualiser et model_hub_check pour vérifier la disponibilité et l’intégrité d’un modèle.",
+      "html": "<h2 id=\"start\">Démarrer l’application<a class=\"heading-anchor\" href=\"#/fr/installation/start\" aria-label=\"Lien vers Démarrer l’application\">#</a></h2><p>Ouvrez <code>CyTools_PersonaRP.exe</code> sous Windows. Si l’environnement privé manque, suivez <a href=\"#/fr/guide-readme\">Fonctions et installation</a>. Les lanceurs et besoins des moteurs varient selon l’application ; un dossier de sources copié n’est pas nécessairement une installation portable.</p>\n<h3 id=\"cyinstaller-releases\">Installer et mettre à jour avec CyInstaller<a class=\"heading-anchor\" href=\"#/fr/installation/cyinstaller-releases\" aria-label=\"Lien vers Installer et mettre à jour avec CyInstaller\">#</a></h3><p>Les installateurs Windows et Linux .run/.deb sont disponibles via <a href=\"https://github.com/MrMybal/CyTools_PersonaRP/releases/latest\" target=\"_blank\" rel=\"noopener noreferrer\">les releases GitHub</a>. Le ZIP portable complet contient son moteur de mise à jour et fonctionne dans un dossier accessible en écriture. Ouvrez <strong>Mises à jour</strong> pour utiliser CyInstaller dans cette copie. Le moteur vérifie les téléchargements GitHub en HTTPS avec SHA-256. Le paquet Debian passe par APT et stocke les données de travail dans le dossier XDG de l’utilisateur. Pour le premier passage à CyInstaller, utilisez un dossier distinct et conservez une sauvegarde externe des données.</p>\n<h2 id=\"models\">Moteurs et modèles<a class=\"heading-anchor\" href=\"#/fr/installation/models\" aria-label=\"Lien vers Moteurs et modèles\">#</a></h2><p>Les modèles de langage, la description d’images et la voix utilisent des composants compatibles distincts. Choisissez un modèle adapté à la mémoire du CPU ou du GPU sélectionné. Charger un modèle de langage ne rend pas automatiquement la génération vocale disponible.</p>\n<p>Lisez la licence et la source affichées pour chaque composant avant téléchargement. Si l’accès est restreint, ouvrez la page officielle du modèle, obtenez l’accès avec votre compte et connectez-vous localement. Ne collez pas vos identifiants dans les réglages de génération.</p>\n<h2 id=\"storage\">Stockage<a class=\"heading-anchor\" href=\"#/fr/installation/storage\" aria-label=\"Lien vers Stockage\">#</a></h2><p>Séparez les données et les poids des modèles des fichiers de l’application. Vérifiez le dossier d’installation et l’espace disque avant un téléchargement volumineux. Modifier le cache de téléchargement ne déplace pas les modèles existants.</p>\n<h2 id=\"shared-models\">Modèles partagés avec CyModelHub<a class=\"heading-anchor\" href=\"#/fr/installation/shared-models\" aria-label=\"Lien vers Modèles partagés avec CyModelHub\">#</a></h2><p>Installez <a href=\"https://github.com/MrMybal/CyModelHub\" target=\"_blank\" rel=\"noopener noreferrer\">CyModelHub</a> séparément pour partager\nles modèles sur cet ordinateur. Au démarrage, l’application enregistre les modèles\npersistants qu’elle détecte. Un modèle compatible et vérifié peut être utilisé à son\nemplacement actuel. Ouvrez <strong>Options → Modèles partagés</strong> pour consulter la dernière\nsynchronisation, voir les erreurs ou actualiser le catalogue. Les modèles existants\nrestent utilisables si le Hub est indisponible.</p>\n<p>Dans la CLI ou via MCP, utilisez <code>model_hub_sync_status</code> pour consulter le résultat,\n<code>model_hub_sync</code> pour actualiser et <code>model_hub_check</code> pour vérifier la disponibilité\net l’intégrité d’un modèle.</p>\n",
+      "text": "Démarrer l’application # Ouvrez CyTools_PersonaRP.exe sous Windows. Si l’environnement privé manque, suivez Fonctions et installation . Les lanceurs et besoins des moteurs varient selon l’application ; un dossier de sources copié n’est pas nécessairement une installation portable. Installer et mettre à jour avec CyInstaller # Les installateurs Windows et Linux .run/.deb sont disponibles via les releases GitHub . Le ZIP portable complet contient son moteur de mise à jour et fonctionne dans un dossier accessible en écriture. Ouvrez Mises à jour pour utiliser CyInstaller dans cette copie. Le moteur vérifie les téléchargements GitHub en HTTPS avec SHA-256. Le paquet Debian passe par APT et stocke les données de travail dans le dossier XDG de l’utilisateur. Pour le premier passage à CyInstaller, utilisez un dossier distinct et conservez une sauvegarde externe des données. Moteurs et modèles # Les modèles de langage, la description d’images et la voix utilisent des composants compatibles distincts. Choisissez un modèle adapté à la mémoire du CPU ou du GPU sélectionné. Charger un modèle de langage ne rend pas automatiquement la génération vocale disponible. Lisez la licence et la source affichées pour chaque composant avant téléchargement. Si l’accès est restreint, ouvrez la page officielle du modèle, obtenez l’accès avec votre compte et connectez-vous localement. Ne collez pas vos identifiants dans les réglages de génération. Stockage # Séparez les données et les poids des modèles des fichiers de l’application. Vérifiez le dossier d’installation et l’espace disque avant un téléchargement volumineux. Modifier le cache de téléchargement ne déplace pas les modèles existants. Modèles partagés avec CyModelHub # Installez CyModelHub séparément pour partager les modèles sur cet ordinateur. Au démarrage, l’application enregistre les modèles persistants qu’elle détecte. Un modèle compatible et vérifié peut être utilisé à son emplacement actuel. Ouvrez Options → Modèles partagés pour consulter la dernière synchronisation, voir les erreurs ou actualiser le catalogue. Les modèles existants restent utilisables si le Hub est indisponible. Dans la CLI ou via MCP, utilisez model_hub_sync_status pour consulter le résultat, model_hub_sync pour actualiser et model_hub_check pour vérifier la disponibilité et l’intégrité d’un modèle.",
       "headings": [
         {
           "id": "start",
           "text": "Démarrer l’application",
           "level": 2
+        },
+        {
+          "id": "cyinstaller-releases",
+          "text": "Installer et mettre à jour avec CyInstaller",
+          "level": 3
         },
         {
           "id": "models",
@@ -3695,15 +5424,43 @@
         }
       ],
       "anchors": [],
+      "searchSections": [
+        {
+          "anchor": "start",
+          "start": 25,
+          "end": 281
+        },
+        {
+          "anchor": "cyinstaller-releases",
+          "start": 328,
+          "end": 879
+        },
+        {
+          "anchor": "models",
+          "start": 901,
+          "end": 1443
+        },
+        {
+          "anchor": "storage",
+          "start": 1455,
+          "end": 1694
+        },
+        {
+          "anchor": "shared-models",
+          "start": 1730,
+          "end": 2348
+        }
+      ],
       "languages": [],
       "code": "",
       "assets": [],
       "links": [
         "#/fr/guide-readme",
+        "https://github.com/MrMybal/CyTools_PersonaRP/releases/latest",
         "https://github.com/MrMybal/CyModelHub"
       ],
       "kind": "guide",
-      "revision": "9c1541fb8a23"
+      "revision": "fe48480d55a9"
     },
     {
       "id": "licenses",
@@ -3729,6 +5486,18 @@
         }
       ],
       "anchors": [],
+      "searchSections": [
+        {
+          "anchor": "application",
+          "start": 31,
+          "end": 243
+        },
+        {
+          "anchor": "models",
+          "start": 274,
+          "end": 545
+        }
+      ],
       "languages": [],
       "code": "",
       "assets": [],
@@ -3766,6 +5535,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 233,
+          "end": 642
+        },
+        {
+          "anchor": "returns",
+          "start": 653,
+          "end": 860
+        },
+        {
+          "anchor": "behaviour",
+          "start": 885,
+          "end": 1081
+        }
       ],
       "languages": [
         "powershell"
@@ -3807,6 +5593,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 181,
+          "end": 834
+        },
+        {
+          "anchor": "returns",
+          "start": 845,
+          "end": 1040
+        },
+        {
+          "anchor": "behaviour",
+          "start": 1065,
+          "end": 1256
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -3846,6 +5649,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 241,
+          "end": 1462
+        },
+        {
+          "anchor": "returns",
+          "start": 1473,
+          "end": 2104
+        },
+        {
+          "anchor": "behaviour",
+          "start": 2129,
+          "end": 2323
+        }
       ],
       "languages": [
         "powershell"
@@ -3887,6 +5707,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 210,
+          "end": 1820
+        },
+        {
+          "anchor": "returns",
+          "start": 1831,
+          "end": 2251
+        },
+        {
+          "anchor": "behaviour",
+          "start": 2276,
+          "end": 2462
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -3926,6 +5763,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 287,
+          "end": 1239
+        },
+        {
+          "anchor": "returns",
+          "start": 1250,
+          "end": 1843
+        },
+        {
+          "anchor": "behaviour",
+          "start": 1868,
+          "end": 2066
+        }
       ],
       "languages": [
         "powershell"
@@ -3967,6 +5821,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 282,
+          "end": 1846
+        },
+        {
+          "anchor": "returns",
+          "start": 1857,
+          "end": 2900
+        },
+        {
+          "anchor": "behaviour",
+          "start": 2925,
+          "end": 3109
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -4006,6 +5877,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 227,
+          "end": 914
+        },
+        {
+          "anchor": "returns",
+          "start": 925,
+          "end": 1122
+        },
+        {
+          "anchor": "behaviour",
+          "start": 1147,
+          "end": 1335
+        }
       ],
       "languages": [
         "powershell"
@@ -4047,6 +5935,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 176,
+          "end": 279
+        },
+        {
+          "anchor": "returns",
+          "start": 290,
+          "end": 542
+        },
+        {
+          "anchor": "behaviour",
+          "start": 567,
+          "end": 764
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -4086,6 +5991,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 99,
+          "end": 249
+        },
+        {
+          "anchor": "returns",
+          "start": 260,
+          "end": 460
+        },
+        {
+          "anchor": "behaviour",
+          "start": 485,
+          "end": 676
+        }
       ],
       "languages": [
         "powershell"
@@ -4127,6 +6049,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 296,
+          "end": 1469
+        },
+        {
+          "anchor": "returns",
+          "start": 1480,
+          "end": 1852
+        },
+        {
+          "anchor": "behaviour",
+          "start": 1877,
+          "end": 2078
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -4166,6 +6105,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 54,
+          "end": 202
+        },
+        {
+          "anchor": "returns",
+          "start": 213,
+          "end": 411
+        },
+        {
+          "anchor": "behaviour",
+          "start": 436,
+          "end": 625
+        }
       ],
       "languages": [
         "powershell"
@@ -4207,6 +6163,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 554,
+          "end": 1243
+        },
+        {
+          "anchor": "returns",
+          "start": 1254,
+          "end": 1890
+        },
+        {
+          "anchor": "behaviour",
+          "start": 1915,
+          "end": 2109
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -4246,6 +6219,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 102,
+          "end": 203
+        },
+        {
+          "anchor": "returns",
+          "start": 214,
+          "end": 625
+        },
+        {
+          "anchor": "behaviour",
+          "start": 650,
+          "end": 846
+        }
       ],
       "languages": [
         "powershell"
@@ -4287,6 +6277,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 69,
+          "end": 335
+        },
+        {
+          "anchor": "returns",
+          "start": 346,
+          "end": 444
+        },
+        {
+          "anchor": "behaviour",
+          "start": 469,
+          "end": 659
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -4326,6 +6333,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 60,
+          "end": 239
+        },
+        {
+          "anchor": "returns",
+          "start": 250,
+          "end": 398
+        },
+        {
+          "anchor": "behaviour",
+          "start": 423,
+          "end": 617
+        }
       ],
       "languages": [
         "powershell"
@@ -4367,6 +6391,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 268,
+          "end": 820
+        },
+        {
+          "anchor": "returns",
+          "start": 831,
+          "end": 1199
+        },
+        {
+          "anchor": "behaviour",
+          "start": 1224,
+          "end": 1418
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -4406,6 +6447,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 53,
+          "end": 153
+        },
+        {
+          "anchor": "returns",
+          "start": 164,
+          "end": 302
+        },
+        {
+          "anchor": "behaviour",
+          "start": 327,
+          "end": 524
+        }
       ],
       "languages": [
         "powershell"
@@ -4447,6 +6505,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 60,
+          "end": 176
+        },
+        {
+          "anchor": "returns",
+          "start": 187,
+          "end": 401
+        },
+        {
+          "anchor": "behaviour",
+          "start": 426,
+          "end": 614
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -4486,6 +6561,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 72,
+          "end": 257
+        },
+        {
+          "anchor": "returns",
+          "start": 268,
+          "end": 407
+        },
+        {
+          "anchor": "behaviour",
+          "start": 432,
+          "end": 620
+        }
       ],
       "languages": [
         "powershell"
@@ -4527,6 +6619,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 55,
+          "end": 169
+        },
+        {
+          "anchor": "returns",
+          "start": 180,
+          "end": 379
+        },
+        {
+          "anchor": "behaviour",
+          "start": 404,
+          "end": 590
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -4566,6 +6675,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 196,
+          "end": 359
+        },
+        {
+          "anchor": "returns",
+          "start": 370,
+          "end": 563
+        },
+        {
+          "anchor": "behaviour",
+          "start": 588,
+          "end": 782
+        }
       ],
       "languages": [
         "powershell"
@@ -4607,6 +6733,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 469,
+          "end": 741
+        },
+        {
+          "anchor": "returns",
+          "start": 752,
+          "end": 1111
+        },
+        {
+          "anchor": "behaviour",
+          "start": 1136,
+          "end": 1336
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -4646,6 +6789,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 144,
+          "end": 264
+        },
+        {
+          "anchor": "returns",
+          "start": 275,
+          "end": 475
+        },
+        {
+          "anchor": "behaviour",
+          "start": 500,
+          "end": 683
+        }
       ],
       "languages": [
         "powershell"
@@ -4687,6 +6847,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 140,
+          "end": 313
+        },
+        {
+          "anchor": "returns",
+          "start": 324,
+          "end": 525
+        },
+        {
+          "anchor": "behaviour",
+          "start": 550,
+          "end": 732
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -4726,6 +6903,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 212,
+          "end": 315
+        },
+        {
+          "anchor": "returns",
+          "start": 326,
+          "end": 521
+        },
+        {
+          "anchor": "behaviour",
+          "start": 546,
+          "end": 737
+        }
       ],
       "languages": [
         "powershell"
@@ -4767,6 +6961,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 114,
+          "end": 287
+        },
+        {
+          "anchor": "returns",
+          "start": 298,
+          "end": 499
+        },
+        {
+          "anchor": "behaviour",
+          "start": 524,
+          "end": 714
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -4806,6 +7017,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 70,
+          "end": 190
+        },
+        {
+          "anchor": "returns",
+          "start": 201,
+          "end": 287
+        },
+        {
+          "anchor": "behaviour",
+          "start": 312,
+          "end": 511
+        }
       ],
       "languages": [
         "powershell"
@@ -4847,6 +7075,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 122,
+          "end": 242
+        },
+        {
+          "anchor": "returns",
+          "start": 253,
+          "end": 393
+        },
+        {
+          "anchor": "behaviour",
+          "start": 418,
+          "end": 607
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -4886,6 +7131,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 346,
+          "end": 466
+        },
+        {
+          "anchor": "returns",
+          "start": 477,
+          "end": 618
+        },
+        {
+          "anchor": "behaviour",
+          "start": 643,
+          "end": 833
+        }
       ],
       "languages": [
         "powershell"
@@ -4927,6 +7189,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 158,
+          "end": 274
+        },
+        {
+          "anchor": "returns",
+          "start": 285,
+          "end": 370
+        },
+        {
+          "anchor": "behaviour",
+          "start": 395,
+          "end": 583
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -4966,6 +7245,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 108,
+          "end": 209
+        },
+        {
+          "anchor": "returns",
+          "start": 220,
+          "end": 359
+        },
+        {
+          "anchor": "behaviour",
+          "start": 384,
+          "end": 575
+        }
       ],
       "languages": [
         "powershell"
@@ -5007,6 +7303,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 67,
+          "end": 181
+        },
+        {
+          "anchor": "returns",
+          "start": 192,
+          "end": 279
+        },
+        {
+          "anchor": "behaviour",
+          "start": 304,
+          "end": 494
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -5046,6 +7359,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 71,
+          "end": 187
+        },
+        {
+          "anchor": "returns",
+          "start": 198,
+          "end": 285
+        },
+        {
+          "anchor": "behaviour",
+          "start": 310,
+          "end": 500
+        }
       ],
       "languages": [
         "powershell"
@@ -5087,6 +7417,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 87,
+          "end": 188
+        },
+        {
+          "anchor": "returns",
+          "start": 199,
+          "end": 393
+        },
+        {
+          "anchor": "behaviour",
+          "start": 418,
+          "end": 615
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -5126,6 +7473,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 83,
+          "end": 199
+        },
+        {
+          "anchor": "returns",
+          "start": 210,
+          "end": 295
+        },
+        {
+          "anchor": "behaviour",
+          "start": 320,
+          "end": 508
+        }
       ],
       "languages": [
         "powershell"
@@ -5167,6 +7531,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 34,
+          "end": 154
+        },
+        {
+          "anchor": "returns",
+          "start": 165,
+          "end": 250
+        },
+        {
+          "anchor": "behaviour",
+          "start": 275,
+          "end": 463
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -5206,6 +7587,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 49,
+          "end": 210
+        },
+        {
+          "anchor": "returns",
+          "start": 221,
+          "end": 357
+        },
+        {
+          "anchor": "behaviour",
+          "start": 382,
+          "end": 579
+        }
       ],
       "languages": [
         "powershell"
@@ -5247,6 +7645,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 65,
+          "end": 245
+        },
+        {
+          "anchor": "returns",
+          "start": 256,
+          "end": 393
+        },
+        {
+          "anchor": "behaviour",
+          "start": 418,
+          "end": 606
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -5286,6 +7701,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 76,
+          "end": 192
+        },
+        {
+          "anchor": "returns",
+          "start": 203,
+          "end": 291
+        },
+        {
+          "anchor": "behaviour",
+          "start": 316,
+          "end": 510
+        }
       ],
       "languages": [
         "powershell"
@@ -5327,6 +7759,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 161,
+          "end": 620
+        },
+        {
+          "anchor": "returns",
+          "start": 631,
+          "end": 879
+        },
+        {
+          "anchor": "behaviour",
+          "start": 904,
+          "end": 1095
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -5366,6 +7815,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 75,
+          "end": 195
+        },
+        {
+          "anchor": "returns",
+          "start": 206,
+          "end": 295
+        },
+        {
+          "anchor": "behaviour",
+          "start": 320,
+          "end": 510
+        }
       ],
       "languages": [
         "powershell"
@@ -5407,6 +7873,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 174,
+          "end": 548
+        },
+        {
+          "anchor": "returns",
+          "start": 559,
+          "end": 711
+        },
+        {
+          "anchor": "behaviour",
+          "start": 736,
+          "end": 921
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -5446,6 +7929,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 85,
+          "end": 185
+        },
+        {
+          "anchor": "returns",
+          "start": 196,
+          "end": 331
+        },
+        {
+          "anchor": "behaviour",
+          "start": 356,
+          "end": 556
+        }
       ],
       "languages": [
         "powershell"
@@ -5487,6 +7987,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 98,
+          "end": 277
+        },
+        {
+          "anchor": "returns",
+          "start": 288,
+          "end": 496
+        },
+        {
+          "anchor": "behaviour",
+          "start": 521,
+          "end": 718
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -5526,6 +8043,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 99,
+          "end": 215
+        },
+        {
+          "anchor": "returns",
+          "start": 226,
+          "end": 361
+        },
+        {
+          "anchor": "behaviour",
+          "start": 386,
+          "end": 577
+        }
       ],
       "languages": [
         "powershell"
@@ -5567,6 +8101,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 96,
+          "end": 281
+        },
+        {
+          "anchor": "returns",
+          "start": 292,
+          "end": 427
+        },
+        {
+          "anchor": "behaviour",
+          "start": 452,
+          "end": 643
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -5606,6 +8157,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 259,
+          "end": 946
+        },
+        {
+          "anchor": "returns",
+          "start": 957,
+          "end": 1260
+        },
+        {
+          "anchor": "behaviour",
+          "start": 1285,
+          "end": 1473
+        }
       ],
       "languages": [
         "powershell"
@@ -5647,6 +8215,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 99,
+          "end": 198
+        },
+        {
+          "anchor": "returns",
+          "start": 209,
+          "end": 344
+        },
+        {
+          "anchor": "behaviour",
+          "start": 369,
+          "end": 558
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -5686,6 +8271,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 98,
+          "end": 212
+        },
+        {
+          "anchor": "returns",
+          "start": 223,
+          "end": 358
+        },
+        {
+          "anchor": "behaviour",
+          "start": 383,
+          "end": 572
+        }
       ],
       "languages": [
         "powershell"
@@ -5727,6 +8329,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 131,
+          "end": 314
+        },
+        {
+          "anchor": "returns",
+          "start": 325,
+          "end": 480
+        },
+        {
+          "anchor": "behaviour",
+          "start": 505,
+          "end": 697
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -5766,6 +8385,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 149,
+          "end": 813
+        },
+        {
+          "anchor": "returns",
+          "start": 824,
+          "end": 910
+        },
+        {
+          "anchor": "behaviour",
+          "start": 935,
+          "end": 1133
+        }
       ],
       "languages": [
         "powershell"
@@ -5807,6 +8443,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 106,
+          "end": 204
+        },
+        {
+          "anchor": "returns",
+          "start": 215,
+          "end": 472
+        },
+        {
+          "anchor": "behaviour",
+          "start": 497,
+          "end": 686
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -5846,6 +8499,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 54,
+          "end": 150
+        },
+        {
+          "anchor": "returns",
+          "start": 161,
+          "end": 416
+        },
+        {
+          "anchor": "behaviour",
+          "start": 441,
+          "end": 628
+        }
       ],
       "languages": [
         "powershell"
@@ -5887,6 +8557,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 191,
+          "end": 518
+        },
+        {
+          "anchor": "returns",
+          "start": 529,
+          "end": 909
+        },
+        {
+          "anchor": "behaviour",
+          "start": 934,
+          "end": 1124
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -5926,6 +8613,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 178,
+          "end": 502
+        },
+        {
+          "anchor": "returns",
+          "start": 513,
+          "end": 611
+        },
+        {
+          "anchor": "behaviour",
+          "start": 636,
+          "end": 825
+        }
       ],
       "languages": [
         "powershell"
@@ -5967,6 +8671,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 224,
+          "end": 563
+        },
+        {
+          "anchor": "returns",
+          "start": 574,
+          "end": 828
+        },
+        {
+          "anchor": "behaviour",
+          "start": 853,
+          "end": 1051
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -6006,6 +8727,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 1301,
+          "end": 2796
+        },
+        {
+          "anchor": "returns",
+          "start": 2807,
+          "end": 3598
+        },
+        {
+          "anchor": "behaviour",
+          "start": 3623,
+          "end": 3821
+        }
       ],
       "languages": [
         "powershell"
@@ -6047,6 +8785,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 1379,
+          "end": 2711
+        },
+        {
+          "anchor": "returns",
+          "start": 2722,
+          "end": 3513
+        },
+        {
+          "anchor": "behaviour",
+          "start": 3538,
+          "end": 3729
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -6086,6 +8841,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 274,
+          "end": 1342
+        },
+        {
+          "anchor": "returns",
+          "start": 1353,
+          "end": 2116
+        },
+        {
+          "anchor": "behaviour",
+          "start": 2141,
+          "end": 2331
+        }
       ],
       "languages": [
         "powershell"
@@ -6127,6 +8899,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 223,
+          "end": 1303
+        },
+        {
+          "anchor": "returns",
+          "start": 1314,
+          "end": 2019
+        },
+        {
+          "anchor": "behaviour",
+          "start": 2044,
+          "end": 2229
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -6166,6 +8955,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 107,
+          "end": 434
+        },
+        {
+          "anchor": "returns",
+          "start": 445,
+          "end": 754
+        },
+        {
+          "anchor": "behaviour",
+          "start": 779,
+          "end": 971
+        }
       ],
       "languages": [
         "powershell"
@@ -6207,6 +9013,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 1184,
+          "end": 3214
+        },
+        {
+          "anchor": "returns",
+          "start": 3225,
+          "end": 4319
+        },
+        {
+          "anchor": "behaviour",
+          "start": 4344,
+          "end": 4533
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -6246,6 +9069,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 178,
+          "end": 465
+        },
+        {
+          "anchor": "returns",
+          "start": 476,
+          "end": 671
+        },
+        {
+          "anchor": "behaviour",
+          "start": 696,
+          "end": 890
+        }
       ],
       "languages": [
         "powershell"
@@ -6287,6 +9127,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 87,
+          "end": 207
+        },
+        {
+          "anchor": "returns",
+          "start": 218,
+          "end": 305
+        },
+        {
+          "anchor": "behaviour",
+          "start": 330,
+          "end": 519
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -6326,6 +9183,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 172,
+          "end": 522
+        },
+        {
+          "anchor": "returns",
+          "start": 533,
+          "end": 739
+        },
+        {
+          "anchor": "behaviour",
+          "start": 764,
+          "end": 941
+        }
       ],
       "languages": [
         "powershell"
@@ -6367,6 +9241,23 @@
       "anchors": [
         "L1"
       ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 95,
+          "end": 211
+        },
+        {
+          "anchor": "returns",
+          "start": 222,
+          "end": 311
+        },
+        {
+          "anchor": "behaviour",
+          "start": 336,
+          "end": 534
+        }
+      ],
       "languages": [
         "powershell"
       ],
@@ -6406,6 +9297,23 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "contract",
+          "start": 188,
+          "end": 287
+        },
+        {
+          "anchor": "returns",
+          "start": 298,
+          "end": 485
+        },
+        {
+          "anchor": "behaviour",
+          "start": 510,
+          "end": 699
+        }
       ],
       "languages": [
         "powershell"
@@ -6465,6 +9373,38 @@
         "L3",
         "code-2-L1",
         "code-3-L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "cli",
+          "start": 20,
+          "end": 367
+        },
+        {
+          "anchor": "mcp",
+          "start": 374,
+          "end": 590
+        },
+        {
+          "anchor": "task-files",
+          "start": 613,
+          "end": 849
+        },
+        {
+          "anchor": "operations",
+          "start": 863,
+          "end": 1858
+        },
+        {
+          "anchor": "native-communication",
+          "start": 1882,
+          "end": 2991
+        },
+        {
+          "anchor": "local-mcp-access",
+          "start": 3010,
+          "end": 4888
+        }
       ],
       "languages": [
         "powershell"
@@ -6549,10 +9489,12 @@
       "description": "Créez des personnages persistants, des mondes et des relations, puis dialoguez avec des modèles locaux. Des conversations d’assistance séparées, les images, la traduction et les outils vocaux complètent les parcours de personnages",
       "section": "Guide",
       "order": 0,
-      "sourceRevision": "729d28c81867d336",
+      "previous": "",
+      "next": "installation#start",
+      "sourceRevision": "66402c11b8c28a72",
       "locale": "fr",
-      "html": "<p>Créez des personnages persistants, des mondes et des relations, puis dialoguez avec des modèles locaux. Des conversations d’assistance séparées, les images, la traduction et les outils vocaux complètent les parcours de personnages.</p>\n<h2 id=\"getting-started\">Premiers pas<a class=\"heading-anchor\" href=\"#/fr/overview/getting-started\" aria-label=\"Lien vers Premiers pas\">#</a></h2><ol>\n<li>Installez un modèle de langage compatible et sélectionnez son moteur de calcul. Ouvrez ou créez un personnage et, si nécessaire, son monde.</li>\n<li>Modifiez la fiche, les relations et la mémoire du personnage, puis démarrez une session. Examinez les propositions avant de les appliquer aux données enregistrées.</li>\n<li>Utilisez l’espace Assistant pour discuter en dehors du jeu de rôle. Installez séparément un moteur vocal pour lire les dialogues ou traiter des lots de voix.</li>\n</ol>\n<p><a href=\"#/fr/guide-lisez-moi\">Lire le guide d’utilisation</a>.</p>\n<h2 id=\"topics\">Choisir une rubrique<a class=\"heading-anchor\" href=\"#/fr/overview/topics\" aria-label=\"Lien vers Choisir une rubrique\">#</a></h2><ul>\n<li><a href=\"#/fr/installation\">Installation et modèles</a></li>\n<li><a href=\"#/fr/settings\">Réglages et configurations enregistrées</a></li>\n<li><a href=\"#/fr/troubleshooting\">Résoudre un problème</a></li>\n<li><a href=\"#/fr/operations\">Automatisation et API</a></li>\n</ul>\n",
-      "text": "Créez des personnages persistants, des mondes et des relations, puis dialoguez avec des modèles locaux. Des conversations d’assistance séparées, les images, la traduction et les outils vocaux complètent les parcours de personnages. Premiers pas # Installez un modèle de langage compatible et sélectionnez son moteur de calcul. Ouvrez ou créez un personnage et, si nécessaire, son monde. Modifiez la fiche, les relations et la mémoire du personnage, puis démarrez une session. Examinez les propositions avant de les appliquer aux données enregistrées. Utilisez l’espace Assistant pour discuter en dehors du jeu de rôle. Installez séparément un moteur vocal pour lire les dialogues ou traiter des lots de voix. Lire le guide d’utilisation . Choisir une rubrique # Installation et modèles Réglages et configurations enregistrées Résoudre un problème Automatisation et API",
+      "html": "<p>Créez des personnages persistants, des mondes et des relations, puis dialoguez avec des modèles locaux. Des conversations d’assistance séparées, les images, la traduction et les outils vocaux complètent les parcours de personnages.</p>\n<h2 id=\"getting-started\">Premiers pas<a class=\"heading-anchor\" href=\"#/fr/overview/getting-started\" aria-label=\"Lien vers Premiers pas\">#</a></h2><p>Suivez ce parcours avec un exemple court ou jetable avant de lancer un traitement important.</p>\n<ol class=\"content-steps\" role=\"list\"><li><strong class=\"step-title\">Préparer le personnage</strong><p>Installez un modèle de langage compatible et sélectionnez son moteur de calcul. Ouvrez ou créez un personnage et, si nécessaire, son monde.</p>\n<div class=\"step-result\"><strong>Résultat attendu</strong><p>Un modèle installé peut être choisi pour le personnage ou l’assistant.</p>\n</div><details class=\"step-troubleshooting\"><summary>Si cette étape échoue</summary><div><p>Dans <strong>Modèles</strong>, vérifiez le moteur de conversation avant de créer une session.</p>\n</div></details></li><li><strong class=\"step-title\">Démarrer une session de jeu de rôle</strong><p>Modifiez la fiche, les relations et la mémoire du personnage, puis démarrez une session. Examinez les propositions avant de les appliquer aux données enregistrées.</p>\n<div class=\"step-result\"><strong>Résultat attendu</strong><p>Le personnage et le monde choisis fournissent le contexte de la conversation.</p>\n</div></li><li><strong class=\"step-title\">Essayer l’assistant ou ajouter une voix</strong><p>Utilisez l’espace Assistant pour discuter en dehors du jeu de rôle. Installez séparément un moteur vocal pour lire les dialogues ou traiter des lots de voix.</p>\n<div class=\"step-result\"><strong>Résultat attendu</strong><p>L’assistant peut tenir une conversation indépendante. Les fonctions vocales disposent de leur propre moteur.</p>\n</div></li></ol><figure class=\"diagram\"><svg role=\"img\" aria-label=\"Premier parcours\" aria-describedby=\"diagram-description-overview-0\" viewBox=\"0 0 800 100\" width=\"800\" height=\"100\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arrow-overview-0\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0 10 5 0 10Z\" style=\"fill:var(--accent,#278169);stroke:none\"/></marker></defs><path d=\"M210 31L285 31\" marker-end=\"url(#arrow-overview-0)\"/><path d=\"M495 31L570 31\" marker-end=\"url(#arrow-overview-0)\"/><rect x=\"0\" y=\"0\" width=\"210\" height=\"62\" rx=\"8\"/><text text-anchor=\"middle\" font-weight=\"600\"><tspan x=\"105\" y=\"35\">Préparer le personnage</tspan></text><rect x=\"285\" y=\"0\" width=\"210\" height=\"62\" rx=\"8\"/><text text-anchor=\"middle\" font-weight=\"600\"><tspan x=\"390\" y=\"27\">Démarrer une session de</tspan><tspan x=\"390\" y=\"43\">jeu de rôle</tspan></text><rect x=\"570\" y=\"0\" width=\"210\" height=\"62\" rx=\"8\"/><text text-anchor=\"middle\" font-weight=\"600\"><tspan x=\"675\" y=\"27\">Essayer l’assistant ou</tspan><tspan x=\"675\" y=\"43\">ajouter une voix</tspan></text></svg><figcaption>Premier parcours</figcaption><details class=\"diagram-description\" id=\"diagram-description-overview-0\"><summary>Lire l’explication du schéma</summary><p>Visualisez les étapes qui précèdent le premier résultat.</p><p>Éléments: Préparer le personnage · Démarrer une session de jeu de rôle · Essayer l’assistant ou ajouter une voix</p><ol><li>Préparer le personnage → Démarrer une session de jeu de rôle</li><li>Démarrer une session de jeu de rôle → Essayer l’assistant ou ajouter une voix</li></ol></details></figure><p><a href=\"#/fr/guide-lisez-moi\">Lire le guide d’utilisation</a>.</p>\n<h2 id=\"topics\">Choisir une rubrique<a class=\"heading-anchor\" href=\"#/fr/overview/topics\" aria-label=\"Lien vers Choisir une rubrique\">#</a></h2><ul>\n<li><a href=\"#/fr/installation\">Installation et modèles</a></li>\n<li><a href=\"#/fr/settings\">Réglages et configurations enregistrées</a></li>\n<li><a href=\"#/fr/troubleshooting\">Résoudre un problème</a></li>\n<li><a href=\"#/fr/operations\">Automatisation et API</a></li>\n</ul>\n",
+      "text": "Créez des personnages persistants, des mondes et des relations, puis dialoguez avec des modèles locaux. Des conversations d’assistance séparées, les images, la traduction et les outils vocaux complètent les parcours de personnages. Premiers pas # Suivez ce parcours avec un exemple court ou jetable avant de lancer un traitement important. Préparer le personnage Installez un modèle de langage compatible et sélectionnez son moteur de calcul. Ouvrez ou créez un personnage et, si nécessaire, son monde. Résultat attendu Un modèle installé peut être choisi pour le personnage ou l’assistant. Si cette étape échoue Dans Modèles , vérifiez le moteur de conversation avant de créer une session. Démarrer une session de jeu de rôle Modifiez la fiche, les relations et la mémoire du personnage, puis démarrez une session. Examinez les propositions avant de les appliquer aux données enregistrées. Résultat attendu Le personnage et le monde choisis fournissent le contexte de la conversation. Essayer l’assistant ou ajouter une voix Utilisez l’espace Assistant pour discuter en dehors du jeu de rôle. Installez séparément un moteur vocal pour lire les dialogues ou traiter des lots de voix. Résultat attendu L’assistant peut tenir une conversation indépendante. Les fonctions vocales disposent de leur propre moteur. Préparer le personnage Démarrer une session de jeu de rôle Essayer l’assistant ou ajouter une voix Premier parcours Lire l’explication du schéma Visualisez les étapes qui précèdent le premier résultat. Éléments: Préparer le personnage · Démarrer une session de jeu de rôle · Essayer l’assistant ou ajouter une voix Préparer le personnage → Démarrer une session de jeu de rôle Démarrer une session de jeu de rôle → Essayer l’assistant ou ajouter une voix Lire le guide d’utilisation . Choisir une rubrique # Installation et modèles Réglages et configurations enregistrées Résoudre un problème Automatisation et API",
       "headings": [
         {
           "id": "getting-started",
@@ -6566,6 +9508,18 @@
         }
       ],
       "anchors": [],
+      "searchSections": [
+        {
+          "anchor": "getting-started",
+          "start": 247,
+          "end": 1793
+        },
+        {
+          "anchor": "topics",
+          "start": 1817,
+          "end": 1923
+        }
+      ],
       "languages": [],
       "code": "",
       "assets": [],
@@ -6577,7 +9531,7 @@
         "#/fr/operations"
       ],
       "kind": "guide",
-      "revision": "896229e47b13"
+      "revision": "bac08a7a425c"
     },
     {
       "id": "screenshots",
@@ -6601,7 +9555,7 @@
         "assets/6d746dc339bce1f4.png"
       ],
       "links": [],
-      "kind": "media",
+      "kind": "guide",
       "revision": "ffa039ed7e9e"
     },
     {
@@ -6633,6 +9587,23 @@
         }
       ],
       "anchors": [],
+      "searchSections": [
+        {
+          "anchor": "appearance",
+          "start": 12,
+          "end": 231
+        },
+        {
+          "anchor": "configurations",
+          "start": 257,
+          "end": 723
+        },
+        {
+          "anchor": "help",
+          "start": 744,
+          "end": 971
+        }
+      ],
       "languages": [],
       "code": "",
       "assets": [],
@@ -6647,11 +9618,18 @@
       "section": "Guide",
       "order": 70,
       "parent": "overview",
-      "sourceRevision": "098183211ad5bb4f",
+      "previous": "guide-lisez-moi",
+      "next": "",
+      "sourceRevision": "902afb47c411e3bb",
       "locale": "fr",
-      "html": "<h2 id=\"installation\">Un modèle ou un moteur est indisponible<a class=\"heading-anchor\" href=\"#/fr/troubleshooting/installation\" aria-label=\"Lien vers Un modèle ou un moteur est indisponible\">#</a></h2><p>Vérifiez l’état d’installation du moteur sélectionné, pas seulement l’existence d’un dossier. Terminez les téléchargements manquants, contrôlez le format du modèle et ses besoins matériels. Pour un modèle restreint, obtenez l’accès sur le site officiel avant de réessayer.</p>\n<h2 id=\"jobs\">Un traitement échoue ou dure trop longtemps<a class=\"heading-anchor\" href=\"#/fr/troubleshooting/jobs\" aria-label=\"Lien vers Un traitement échoue ou dure trop longtemps\">#</a></h2><p>Ouvrez le journal de l’application et lisez la dernière erreur. Sélectionnez et copiez les lignes utiles, ou copiez le journal complet pour signaler un problème. Vérifiez les sources, l’espace disque et la RAM/VRAM. Annulez un traitement depuis l’application et laissez son processus s’arrêter avant de modifier ou retirer ses fichiers.</p>\n<h2 id=\"outputs\">Conserver la sortie<a class=\"heading-anchor\" href=\"#/fr/troubleshooting/outputs\" aria-label=\"Lien vers Conserver la sortie\">#</a></h2><p>Ouvrez ou exportez le résultat avant de terminer une tâche IA. Ses fichiers temporaires peuvent être nettoyés à sa fin. Conservez les sorties utiles dans une destination séparée ; le dossier privé d’un traitement n’est pas un stockage permanent de projet.</p>\n",
-      "text": "Un modèle ou un moteur est indisponible # Vérifiez l’état d’installation du moteur sélectionné, pas seulement l’existence d’un dossier. Terminez les téléchargements manquants, contrôlez le format du modèle et ses besoins matériels. Pour un modèle restreint, obtenez l’accès sur le site officiel avant de réessayer. Un traitement échoue ou dure trop longtemps # Ouvrez le journal de l’application et lisez la dernière erreur. Sélectionnez et copiez les lignes utiles, ou copiez le journal complet pour signaler un problème. Vérifiez les sources, l’espace disque et la RAM/VRAM. Annulez un traitement depuis l’application et laissez son processus s’arrêter avant de modifier ou retirer ses fichiers. Conserver la sortie # Ouvrez ou exportez le résultat avant de terminer une tâche IA. Ses fichiers temporaires peuvent être nettoyés à sa fin. Conservez les sorties utiles dans une destination séparée ; le dossier privé d’un traitement n’est pas un stockage permanent de projet.",
+      "html": "<h2 id=\"first-check\">Les réponses écrites fonctionnent, mais la voix manque<a class=\"heading-anchor\" href=\"#/fr/troubleshooting/first-check\" aria-label=\"Lien vers Les réponses écrites fonctionnent, mais la voix manque\">#</a></h2><p>Dans <strong>Voix</strong>, consultez l’état du moteur et du modèle de synthèse requis. Choisissez une voix et générez une courte réplique avant de traiter un lot.</p>\n<h2 id=\"installation\">Un modèle ou un moteur est indisponible<a class=\"heading-anchor\" href=\"#/fr/troubleshooting/installation\" aria-label=\"Lien vers Un modèle ou un moteur est indisponible\">#</a></h2><p>Vérifiez l’état d’installation du moteur sélectionné, pas seulement l’existence d’un dossier. Terminez les téléchargements manquants, contrôlez le format du modèle et ses besoins matériels. Pour un modèle restreint, obtenez l’accès sur le site officiel avant de réessayer.</p>\n<h2 id=\"jobs\">Un traitement échoue ou dure trop longtemps<a class=\"heading-anchor\" href=\"#/fr/troubleshooting/jobs\" aria-label=\"Lien vers Un traitement échoue ou dure trop longtemps\">#</a></h2><p>Ouvrez le journal de l’application et lisez la dernière erreur. Sélectionnez et copiez les lignes utiles, ou copiez le journal complet pour signaler un problème. Vérifiez les sources, l’espace disque et la RAM/VRAM. Annulez un traitement depuis l’application et laissez son processus s’arrêter avant de modifier ou retirer ses fichiers.</p>\n<h2 id=\"outputs\">Conserver la sortie<a class=\"heading-anchor\" href=\"#/fr/troubleshooting/outputs\" aria-label=\"Lien vers Conserver la sortie\">#</a></h2><p>Ouvrez ou exportez le résultat avant de terminer une tâche IA. Ses fichiers temporaires peuvent être nettoyés à sa fin. Conservez les sorties utiles dans une destination séparée ; le dossier privé d’un traitement n’est pas un stockage permanent de projet.</p>\n",
+      "text": "Les réponses écrites fonctionnent, mais la voix manque # Dans Voix , consultez l’état du moteur et du modèle de synthèse requis. Choisissez une voix et générez une courte réplique avant de traiter un lot. Un modèle ou un moteur est indisponible # Vérifiez l’état d’installation du moteur sélectionné, pas seulement l’existence d’un dossier. Terminez les téléchargements manquants, contrôlez le format du modèle et ses besoins matériels. Pour un modèle restreint, obtenez l’accès sur le site officiel avant de réessayer. Un traitement échoue ou dure trop longtemps # Ouvrez le journal de l’application et lisez la dernière erreur. Sélectionnez et copiez les lignes utiles, ou copiez le journal complet pour signaler un problème. Vérifiez les sources, l’espace disque et la RAM/VRAM. Annulez un traitement depuis l’application et laissez son processus s’arrêter avant de modifier ou retirer ses fichiers. Conserver la sortie # Ouvrez ou exportez le résultat avant de terminer une tâche IA. Ses fichiers temporaires peuvent être nettoyés à sa fin. Conservez les sorties utiles dans une destination séparée ; le dossier privé d’un traitement n’est pas un stockage permanent de projet.",
       "headings": [
+        {
+          "id": "first-check",
+          "text": "Les réponses écrites fonctionnent, mais la voix manque",
+          "level": 2
+        },
         {
           "id": "installation",
           "text": "Un modèle ou un moteur est indisponible",
@@ -6669,12 +9647,34 @@
         }
       ],
       "anchors": [],
+      "searchSections": [
+        {
+          "anchor": "first-check",
+          "start": 57,
+          "end": 204
+        },
+        {
+          "anchor": "installation",
+          "start": 247,
+          "end": 519
+        },
+        {
+          "anchor": "jobs",
+          "start": 566,
+          "end": 902
+        },
+        {
+          "anchor": "outputs",
+          "start": 925,
+          "end": 1180
+        }
+      ],
       "languages": [],
       "code": "",
       "assets": [],
       "links": [],
       "kind": "guide",
-      "revision": "b8429b595585"
+      "revision": "968777a8acb4"
     },
     {
       "id": "python-create-runtime-create-runtime",
@@ -6701,6 +9701,18 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "signature",
+          "start": 138,
+          "end": 190
+        },
+        {
+          "anchor": "returns",
+          "start": 201,
+          "end": 277
+        }
       ],
       "languages": [
         "python"
@@ -6735,6 +9747,18 @@
       ],
       "anchors": [
         "L1"
+      ],
+      "searchSections": [
+        {
+          "anchor": "signature",
+          "start": 166,
+          "end": 220
+        },
+        {
+          "anchor": "returns",
+          "start": 230,
+          "end": 316
+        }
       ],
       "languages": [
         "python"

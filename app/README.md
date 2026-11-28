@@ -2,14 +2,14 @@
 
 [Documentation](https://mrmybal.github.io/CyTools_PersonaRP/#/en/guide-app-readme) · [Français](https://mrmybal.github.io/CyTools_PersonaRP/#/fr/overview)
 
-`cy.tool.personarp`, built on CyToolsCore 0.14.1. Local roleplay with persistent characters,
+`cy.tool.personarp`, built on CyToolsCore 0.14.2. Local roleplay with persistent characters,
 a shared world, relationships, and machine-readable scene descriptions for image and video
 tools. No model is part of the repository: engines and weights are downloaded from the
 interface (Models tab, Voice tab), each at a pinned revision and verified by SHA-256.
 
 License: GPL-3.0-only (`../LICENSE`). It covers the code, the window, the ComfyUI node pack
 (which carries its own copy of the licence), the Colab project and the example worlds. The SDK,
-CyToolsCore 0.14.1, is MIT: `../LICENCES/CyToolsCore-MIT.txt` and `LICENSE-CyToolsCore.txt`
+CyToolsCore 0.14.2, is MIT: `../LICENCES/CyToolsCore-MIT.txt` and `LICENSE-CyToolsCore.txt`
 (the notice the 0.10.1 scaffold puts beside a Tool's code) hold its full text, and
 `../LICENCES/SOURCES.txt` lists the sources of every component. `LICENCES/` is in git, in the
 release zip (with `Python-Runtime-Notices.txt` written by `build_release.py`) and in the Colab
@@ -559,7 +559,7 @@ adaptations, source hashes and reproducible refresh instructions.
 Windows x64 source installation uses the pinned native platform wheel:
 
 ```powershell
-python -m pip install "cytools-core==0.14.1" --find-links app/packages
+python -m pip install "cytools-core==0.14.2" --find-links app/packages
 ```
 
 The same wheel and SHA-256 are included in `app/packages/native-core.json`.
@@ -583,7 +583,9 @@ No GitHub workflow is required.
 
 ## Shared models with CyModelHub
 
-CyToolsCore 0.14.1 registers the application's detected local models with CyModelHub
+CyToolsCore 0.14.2 registers the application's detected local models with CyModelHub
 in the background at startup. The application can read verified compatible weights at
 their shared paths. Use Options to inspect or refresh the catalogue, or use
 `model_hub_sync_status` and `model_hub_sync` through CLI/MCP. Install CyModelHub separately.
+
+#

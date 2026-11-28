@@ -25,7 +25,7 @@ def test_the_sdk_is_declared_mit_and_the_tool_gpl_3_only():
     assert manifest['homepage'] == 'https://github.com/MrMybal/CyTools_PersonaRP'
     entries = {entry['kind']: entry for entry in json.loads(_text(APP / 'licenses.json'))}
     assert entries['Tool']['license'] == 'GPL-3.0-only'
-    assert entries['SDK']['license'] == 'MIT' and entries['SDK']['name'] == 'CyToolsCore 0.14.1'
+    assert entries['SDK']['license'] == 'MIT' and entries['SDK']['name'] == 'CyToolsCore 0.14.2'
 
 
 def test_licences_holds_the_full_mit_text_of_the_sdk_and_its_sources():
@@ -44,10 +44,10 @@ def test_the_installed_sdk_is_the_pinned_mit_release():
     requirement = _text(APP / 'requirements.txt')
     lock = json.loads(_text(APP / 'packages/native-core.json'))
     assert 'cytools-core==' + lock['version'] in requirement
-    assert lock['cymcpRevision'] == '34d4bcae126bc83d1a2925b5047dac36e3d09d92'
+    assert lock['cymcpRevision'] == '35d2d4fd85982d3d0ba278594e85fa37f325b4f2'
     distribution = metadata.distribution('cytools-core')
     assert distribution.metadata.get('License-Expression') == 'MIT'
-    assert distribution.version == lock['version'] == '0.14.1'
+    assert distribution.version == lock['version'] == '0.14.2'
     import hashlib
     wheel = APP / 'packages' / lock['wheel']
     assert hashlib.sha256(wheel.read_bytes()).hexdigest() == lock['sha256']

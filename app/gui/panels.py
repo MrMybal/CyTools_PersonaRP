@@ -1515,7 +1515,9 @@ def updates_tab(app):
         app.notice = 'Preferences saved.'
 
     imgui.begin_disabled(app.busy)
-    for kind, caption in (('engine', 'llama.cpp engine'), ('app', 'CyTools application')):
+    from cyinstaller_bridge import draw
+    draw(tr, enabled=not app.busy)
+    for kind, caption in (('engine', 'llama.cpp engine'),):
         widgets.section(caption)
         for position, (action, label, glyph) in enumerate(UPDATE_ACTIONS):
             if position:

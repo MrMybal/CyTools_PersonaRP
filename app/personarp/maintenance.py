@@ -247,43 +247,16 @@ def rollback_engine():
 
 
 def apply_pending_app():
-    """Swap the application directory at launch, under the lock, keeping the old one."""
-    pending = read_json(SETTINGS / 'app-pending.json')
-    if not pending:
-        return
-    import psutil
-    for process in psutil.process_iter(['pid', 'cmdline']):
-        if process.pid == os.getpid():
-            continue
-        try:
-            if any(str(APP).casefold() in str(arg).casefold() for arg in (process.info['cmdline'] or [])):
-                raise CyToolError('Busy', 'Close the other windows and services of this Tool first.')
-        except (psutil.AccessDenied, psutil.NoSuchProcess):
-            pass
-    with exclusive():
-        source = (ROOT / pending['path']).resolve()
-        if not source.is_relative_to((RUNTIME / 'updates/app').resolve()):
-            raise CyToolError('InvalidUpdate', 'Invalid application source.')
-        actual = {str(f.relative_to(source)): sha(f) for f in source.rglob('*')
-                  if f.is_file() and '__pycache__' not in f.parts}
-        if actual != pending['files']:
-            raise CyToolError('IntegrityFailure', 'The staged application changed after verification.')
-        backup = RUNTIME / 'updates/app' / ('previous-' + str(time.time_ns()))
-        previous = {'path': str(backup.relative_to(ROOT)),
-                    'version': read_json(APP / 'release.json').get('version'),
-                    'files': {str(f.relative_to(APP)): sha(f) for f in APP.rglob('*')
-                              if f.is_file() and '__pycache__' not in f.parts}}
-        APP.rename(backup)
-        try:
-            source.rename(APP)
-        except BaseException:
-            backup.rename(APP)
-            raise
-        write_json(SETTINGS / 'app-previous.json', previous)
-        (SETTINGS / 'app-pending.json').unlink()
+    return None
 
 
 def update(context, parameters):
+    if parameters["kind"] == "app":
+        from cyinstaller_bridge import command
+        action = parameters["action"]
+        args = {"check": ("check",), "download": ("update", "--download-only"),
+                "activate": ("update", "--apply"), "rollback": ("rollback",)}[action]
+        return command(*args)
     with exclusive(context):
         kind, action = parameters['kind'], parameters['action']
         if action == 'rollback':
