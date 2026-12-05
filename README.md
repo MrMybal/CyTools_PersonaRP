@@ -12,7 +12,7 @@
     </td>
     <td width="300" align="right" valign="top">
       <p><sub>Application license</sub><br><a href="LICENSE"><strong>GPL-3.0-only</strong></a></p>
-      <p><sub>Application version</sub><br><a href="https://github.com/MrMybal/CyTools_PersonaRP/releases/latest"><strong>0.1.9</strong></a><br><strong>EXPERIMENTAL</strong></p>
+      <p><sub>Application version</sub><br><a href="https://github.com/MrMybal/CyTools_PersonaRP/releases/latest"><strong>0.1.10</strong></a><br><strong>EXPERIMENTAL</strong></p>
       <p><a href="https://github.com/MrMybal/CyTools_PersonaRP/releases/latest"><strong>Download</strong></a><br><sub>Windows x64 · Linux x64</sub></p>
     </td>
   </tr>
@@ -31,7 +31,7 @@ If a previous installation occupies the target or you want to move a managed ins
 
 Write character sheets, connect relationships and keep roleplay scenes with local models. Add stable voices, translation and structured visual directions. For writers, roleplayers and creators preparing characters, dialogue and spoken scenes.
 
-> **EXPERIMENTAL · 0.1.9**
+> **EXPERIMENTAL · 0.1.10**
 >
 > Windows and Linux x64 builds are available for evaluation. Backend coverage varies by platform. Read the [version notes and known limitations](VERSION.md).
 
@@ -84,7 +84,7 @@ Use a conversation outside roleplay to draft a character or a world. A compatibl
 
 Releases include builds for **Windows x64** and **Linux x64**. Each portable ZIP includes its private Python runtime and base UI/media dependencies. Models and optional heavy engines are separate downloads.
 
-1. [Download CyTools PersonaRP 0.1.9](https://github.com/MrMybal/CyTools_PersonaRP/releases/download/v0.1.9/CyTools_PersonaRP-0.1.9-win-x64-portable.zip).
+1. [Download CyTools PersonaRP 0.1.10](https://github.com/MrMybal/CyTools_PersonaRP/releases/download/v0.1.10/CyTools_PersonaRP-0.1.10-win-x64-portable.zip).
 2. Extract the complete ZIP into a writable folder. Keep `app/` and `runtime/` beside the launcher.
 3. Open **CyTools_PersonaRP.exe**. Use the installation/model workspace for the components you need; review each component licence and any provider access conditions before download.
 
@@ -127,7 +127,7 @@ The exact base requirements are in [app/requirements.txt](app/requirements.txt).
 
 | Library · source | License · terms | Use / scope |
 | --- | --- | --- |
-| [CyToolsCore 0.14.2](https://github.com/MrMybal/CyToolsCore) | [MIT](LICENCES/CyToolsCore-MIT.txt) | SDK/runtime: jobs, sessions, resources, CLI and MCP. |
+| [CyToolsCore 0.15.1](https://github.com/MrMybal/CyToolsCore) | [MIT](LICENCES/CyToolsCore-MIT.txt) | SDK/runtime: jobs, sessions, resources, CLI and MCP. |
 | [CyMCPSDK 0.7.5](https://github.com/MrMybal/CyMCPSDK) | [MIT](LICENCES/CyMCPSDK-MIT.txt) | Native CLI, JSONL, HTTP and MCP. |
 | [CyUI 1.2.0](https://github.com/MrMybal/CyUI) | [MIT](LICENCES/CyUI-MIT.txt) | Selected bundled Python UI modules. |
 | [CyDoc 0.1.0](https://github.com/MrMybal/CyDoc) | [MIT](LICENCES/CyDoc-MIT.txt) | Bundled offline reader; Node/npm are authoring/build tools only. |
@@ -161,7 +161,7 @@ This table indexes the main components; it does not replace their complete trans
 
 CyToolsCore **0.12.0** uses **CyMCPSDK 0.7.5** for native CLI, JSONL, HTTP and MCP. Discover all effective options with `ai_communication_status` (`includeOperations: true`). Export wanted task results before cleanup. This first migration requires the full Windows package; application-only updates are for installations that already have the native runtime.
 
-Source-build dependency: `app/packages/cytools_core-0.14.2-py3-none-win_amd64.whl`. See [developer instructions](app/README.md) for native builds.
+Source-build dependency: `app/packages/cytools_core-0.15.1-py3-none-win_amd64.whl`. See [developer instructions](app/README.md) for native builds.
 
 
 ## Local MCP access
@@ -190,7 +190,7 @@ Install the full Windows package for this native runtime update; app-only update
 the old runtime ABI. For a local source upgrade, install the bundled wheel:
 
 ```powershell
-runtime/python/Scripts/python.exe -m pip install --no-deps app/packages/cytools_core-0.14.2-py3-none-win_amd64.whl
+runtime/python/Scripts/python.exe -m pip install --no-deps app/packages/cytools_core-0.15.1-py3-none-win_amd64.whl
 ```
 
 Export wanted task files before `cy_finish_task`. Task cleanup preserves original inputs,
@@ -198,7 +198,7 @@ installed models, conversations and persistent project documents.
 
 ## Shared models with CyModelHub
 
-CyToolsCore 0.14.2 registers the application's detected local models with CyModelHub
+CyToolsCore 0.15.1 registers the application's detected local models with CyModelHub
 in the background at startup. The application can read verified compatible weights at
 their shared paths. Use Options to inspect or refresh the catalogue, or use
 `model_hub_sync_status` and `model_hub_sync` through CLI/MCP. Install CyModelHub separately.
@@ -206,3 +206,7 @@ their shared paths. Use Options to inspect or refresh the catalogue, or use
 [CyEIP local and remote engines](app/Docs/EnginePeer.md).
 
 [First steps in the offline manual](app/Documentation/Documentation.html#/en/overview/getting-started). In the application, press **F1** for local help.
+
+## MCP discovery
+
+Code Mode and the on-demand documentation index are enabled with CyToolsCore 0.15.1. Use `cy_tools_search` with `view: "documentation"`, `cy_resources_read` for the agent guide, and `cy_tools_execute` to chain operations. Use `--mcp-catalog direct` for clients using the previous tool names.

@@ -1,12 +1,13 @@
 {
-  "version": "0.14.2",
-  "cymcp": "0.7.5",
-  "cymcpRevision": "35d2d4fd85982d3d0ba278594e85fa37f325b4f2",
-  "wheel": "cytools_core-0.14.2-py3-none-win_amd64.whl",
-  "sha256": "015286af52f7bf7bb6184a3eb1cdad40e2b18abfc0dd43390e78625ffad58a24",
+  "version": "0.15.1",
+  "cymcp": "0.8.0",
+  "cymcpRevision": "721df76c33e49d7d7b05bb55dc388e2b2207184b",
+  "wheel": "cytools_core-0.15.1-py3-none-win_amd64.whl",
+  "sha256": "1cfd8a877c85d0e502e60300fcf12fae7a9e7d44b6aec29d296edafad936f3a0",
   "source": "https://github.com/MrMybal/CyToolsCore",
   "platform": "win_amd64",
   "modelHubClientRevision": "3c69e5fd0b87d1e4640a6147d0120ff8c0d6a32e",
-  "sourceDistribution": "cytools_core-0.14.2.tar.gz",
-  "sourceSha256": "857103d468b7b3e62e6fb8326bc245fb5574bcce7425aa4ad30623b6b4fed861"
+  "sourceDistribution": "cytools_core-0.15.1.tar.gz",
+  "sourceSha256": "857103d468b7b3e62e6fb8326bc245fb5574bcce7425aa4ad30623b6b4fed861",
+  "sourceDistributionSha256": "bf5b40e44607235bc14fdadc698e4fa58ce90d87bda868ac083ad1f2056ff8d4"
 }
